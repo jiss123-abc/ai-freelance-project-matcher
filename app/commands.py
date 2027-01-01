@@ -40,3 +40,45 @@ def register_commands(app):
         db.session.add(user)
         db.session.commit()
         click.echo(f"Admin user created for {email}.")
+
+    @app.cli.command("seed-skills")
+    def seed_skills():
+        """Seed the starter skill list without creating duplicates."""
+        from .models import Skill
+
+        starter_skills = [
+            ("Python", "language"),
+            ("Flask", "framework"),
+            ("JavaScript", "language"),
+            ("HTML", "markup"),
+            ("CSS", "styling"),
+            ("MySQL", "database"),
+            ("C", "language"),
+            ("C++", "language"),
+            ("C#", "language"),
+            ("Node.js", "runtime"),
+            ("SQL", "database"),
+            ("Git", "tool"),
+        ]
+
+        existing_names = {
+            name.lower()
+            for name in db.session.scalars(
+                db.select(Skill.skill_name)
+            ).all()
+        }
+        added = 0
+        for name, skill_type in starter_skills:
+            if name.lower() in existing_names:
+                continue
+            db.session.add(Skill(skill_name=name, skill_type=skill_type))
+            existing_names.add(name.lower())
+            added += 1
+
+        if added:
+            db.session.commit()
+
+        skipped = len(starter_skills) - added
+        click.echo(
+            f"Seeded skills: {added} added, {skipped} already existed."
+        )

@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+
+{% block title %}My Profile - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<h1 class="h3 mb-4">My Profile</h1>
+
+<div class="card shadow-sm mb-4">
+    <div class="card-body">
+        <h2 class="h5 mb-3">Profile details</h2>
+        <form method="post" novalidate>
+            {{ form.hidden_tag() }}
+
+            <div class="row g-3">
+                <div class="col-md-6">
+                    {{ form.phone.label(class_="form-label") }}
+                    {{ form.phone(class_="form-control") }}
+                    {% for error in form.phone.errors %}
+                        <div class="text-danger small">{{ error }}</div>
+                    {% endfor %}
+                </div>
+                <div class="col-md-6">
+                    {{ form.location.label(class_="form-label") }}
+                    {{ form.location(class_="form-control", autocomplete="off", data_autocomplete="places", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                    <div class="form-text">Suggestions from GeoNames (CC BY 4.0). You can type any place.</div>
+                    {% for error in form.location.errors %}
+                        <div class="text-danger small">{{ error }}</div>
+                    {% endfor %}
+                </div>
+                <div class="col-12">
+                    {{ form.bio.label(class_="form-label") }}
+                    {{ form.bio(class_="form-control", rows="3") }}
+                    {% for error in form.bio.errors %}
+                        <div class="text-danger small">{{ error }}</div>
+                    {% endfor %}
+                </div>
+                <div class="col-12">
+                    {{ form.interests.label(class_="form-label") }}
+                    {{ form.interests(class_="form-control", rows="3") }}
+                    {% for error in form.interests.errors %}
+                        <div class="text-danger small">{{ error }}</div>
+                    {% endfor %}
+                </div>
+                <div class="col-12">
+                    {{ form.preferred_work_areas.label(class_="form-label") }}
+                    {{ form.preferred_work_areas(class_="form-control", rows="2", autocomplete="off", data_autocomplete="places", data_multi="true", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                    <div class="form-text">Hold several places separated by commas. Suggestions from GeoNames (CC BY 4.0); you can type any place.</div>
+                    {% for error in form.preferred_work_areas.errors %}
+                        <div class="text-danger small">{{ error }}</div>
+                    {% endfor %}
+                </div>
+                <div class="col-12">
+                    {{ form.skills.label(class_="form-label") }}
+                    {% if form.skills.choices %}
+                        <div class="row row-cols-2 row-cols-md-3 g-2">
+                            {% for value, label in form.skills.choices %}
+                                <div class="col">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" name="skills" id="profile-skill-{{ value }}" value="{{ value }}"{% if value in (form.skills.data or []) %} checked{% endif %}>
+                                        <label class="form-check-label" for="profile-skill-{{ value }}">{{ label }}</label>
+                                    </div>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        <div class="alert alert-warning py-2 mb-0">
+                            No skills are available yet. Ask an admin to run
+                            <code>flask --app run.py seed-skills</code>.
+                        </div>
+                    {% endif %}
+                    {% for error in form.skills.errors %}
+                        <div class="text-danger small">{{ error }}</div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="mt-3">
+                {{ form.submit(class_="btn btn-primary") }}
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Education</h2>
+                    <a class="btn btn-sm btn-outline-primary" href="{{ url_for('profile.add_education') }}">Add education</a>
+                </div>
+                {% if education_entries %}
+                    <ul class="list-group list-group-flush">
+                        {% for entry in education_entries %}
+                            <li class="list-group-item px-0">
+                                <div class="d-flex justify-content-between align-items-start gap-2">
+                                    <div>
+                                        <strong>{{ entry.institution }}</strong>
+                                        {% if entry.degree or entry.field_of_study %}
+                                            <div>{{ entry.degree }}{% if entry.degree and entry.field_of_study %}, {% endif %}{{ entry.field_of_study }}</div>
+                                        {% endif %}
+                                        {% if entry.start_year or entry.end_year %}
+                                            <div class="small text-muted">{{ entry.start_year or "" }} - {{ entry.end_year or "Present / pursuing" }}</div>
+                                        {% endif %}
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('profile.edit_education', education_id=entry.education_id) }}">Edit</a>
+                                        <form method="post" action="{{ url_for('profile.delete_education', education_id=entry.education_id) }}">
+                                            {{ action_form.hidden_tag() }}
+                                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="text-muted mb-0">No education entries yet.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="card shadow-sm h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h5 mb-0">Experience</h2>
+                    <a class="btn btn-sm btn-outline-primary" href="{{ url_for('profile.add_experience') }}">Add experience</a>
+                </div>
+                {% if experience_entries %}
+                    <ul class="list-group list-group-flush">
+                        {% for entry in experience_entries %}
+                            <li class="list-group-item px-0">
+                                <div class="d-flex justify-content-between align-items-start gap-2">
+                                    <div>
+                                        <strong>{{ entry.job_title }}</strong>
+                                        {% if entry.company_name %}<div>{{ entry.company_name }}</div>{% endif %}
+                                        {% if entry.start_date or entry.end_date %}
+                                            <div class="small text-muted">{{ entry.start_date or "" }} - {{ entry.end_date or "" }}</div>
+                                        {% endif %}
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('profile.edit_experience', experience_id=entry.experience_id) }}">Edit</a>
+                                        <form method="post" action="{{ url_for('profile.delete_experience', experience_id=entry.experience_id) }}">
+                                            {{ action_form.hidden_tag() }}
+                                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p class="text-muted mb-0">No experience entries yet.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/typeahead.js') }}"></script>
+{% endblock %}

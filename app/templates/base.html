@@ -12,6 +12,12 @@
             <a class="navbar-brand" href="{{ url_for('main.home') }}">Freelance Project Matcher</a>
             <div class="d-flex align-items-center gap-2">
                 {% if current_user.is_authenticated %}
+                    {% if current_user.role == "freelancer" %}
+                        <a class="btn btn-outline-light btn-sm" href="{{ url_for('profile.freelancer_profile') }}">My Profile</a>
+                    {% elif current_user.role == "client" %}
+                        <a class="btn btn-outline-light btn-sm" href="{{ url_for('profile.client_profile') }}">Company Profile</a>
+                        <a class="btn btn-outline-light btn-sm" href="{{ url_for('projects.list_projects') }}">My Projects</a>
+                    {% endif %}
                     <span class="navbar-text text-light">{{ current_user.full_name }} ({{ current_user.role }})</span>
                     <form method="post" action="{{ url_for('auth.logout') }}" class="d-inline">
                         <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">

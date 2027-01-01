@@ -4,3 +4,8 @@ env/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+data/geonames/
+data/institutions/
+cities1000.zip
+IN.zip

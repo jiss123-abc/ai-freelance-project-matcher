@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}{{ heading }} - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h1 class="h3 mb-4">{{ heading }}</h1>
+                <script type="application/json" id="degree-duration-data">{{ degree_durations|tojson }}</script>
+                <script type="application/json" id="degree-field-data">{{ degree_fields|tojson }}</script>
+                <form method="post" novalidate data-education-form data-current-year="{{ current_year }}">
+                    {{ form.hidden_tag() }}
+
+                    <div class="mb-3">
+                        {{ form.institution.label(class_="form-label") }}
+                        {{ form.institution(class_="form-control", autocomplete="off", data_autocomplete="institution", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                        {% for error in form.institution.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    <div class="mb-3">
+                        {{ form.degree.label(class_="form-label") }}
+                        {{ form.degree(class_="form-control", autocomplete="off", data_autocomplete="degree", data_show_on_focus="true", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                        {% for error in form.degree.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    <div class="mb-3">
+                        {{ form.field_of_study.label(class_="form-label") }}
+                        {% set degree_value = (form.degree.data or "")|trim %}
+                        {{ form.field_of_study(class_="form-control", autocomplete="off", data_autocomplete="field_of_study", data_degree_source="degree", data_show_on_focus="true", data_suggestions_url=url_for('suggestions.suggestions'), disabled=(not degree_value)) }}
+                        <div class="form-text">Institution suggestions come from AISHE and worldwide university data; degree and field suggestions come from starter data lists. Fields adapt to the selected degree. Choose "Other (type it)" for a missing specialisation; unlisted degrees allow free typing.</div>
+                        {% for error in form.field_of_study.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            {{ form.start_year.label(class_="form-label") }}
+                            {{ form.start_year(class_="form-select") }}
+                            {% for error in form.start_year.errors %}
+                                <div class="text-danger small">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+                        <div class="col-md-6">
+                            {{ form.end_year.label(class_="form-label") }}
+                            {{ form.end_year(class_="form-select") }}
+                            {% for error in form.end_year.errors %}
+                                <div class="text-danger small">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <div class="form-text mb-2" data-education-year-hint></div>
+                    <div class="text-danger small mb-3" data-education-year-error role="alert" hidden></div>
+
+                    {{ form.submit(class_="btn btn-primary") }}
+                    <a class="btn btn-link" href="{{ url_for('profile.freelancer_profile') }}">Back to profile</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/typeahead.js') }}"></script>
+<script src="{{ url_for('static', filename='js/education.js') }}"></script>
+{% endblock %}

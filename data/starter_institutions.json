@@ -1,0 +1,27 @@
+{
+  "description": "Starter data: sample list of well-known Indian institutions, including institutions in Kerala. This is not a complete or authoritative directory.",
+  "values": [
+    "University of Kerala",
+    "Cochin University of Science and Technology",
+    "National Institute of Technology Calicut",
+    "Mahatma Gandhi University",
+    "APJ Abdul Kalam Technological University",
+    "University of Calicut",
+    "Kerala Agricultural University",
+    "Sree Chitra Tirunal Institute for Medical Sciences and Technology",
+    "Rajiv Gandhi Institute of Technology",
+    "Government Engineering College Thrissur",
+    "Indian Institute of Technology Madras",
+    "Indian Institute of Technology Bombay",
+    "Indian Institute of Technology Delhi",
+    "Indian Institute of Science",
+    "University of Delhi",
+    "University of Mumbai",
+    "Anna University",
+    "Jadavpur University",
+    "Banaras Hindu University",
+    "National Institute of Technology Tiruchirappalli",
+    "All India Institute of Medical Sciences",
+    "Tata Institute of Social Sciences"
+  ]
+}

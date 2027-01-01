@@ -1,0 +1,25 @@
+{
+  "description": "Starter data: sample list of well-known companies. This is not a complete or authoritative list.",
+  "values": [
+    "Tata Consultancy Services",
+    "Infosys",
+    "Wipro",
+    "HCLTech",
+    "Tech Mahindra",
+    "Cognizant",
+    "Accenture",
+    "Deloitte",
+    "Capgemini",
+    "IBM",
+    "Microsoft",
+    "Google",
+    "Amazon",
+    "Zoho",
+    "Freshworks",
+    "UST",
+    "IBS Software",
+    "Oracle",
+    "SAP",
+    "Adobe"
+  ]
+}

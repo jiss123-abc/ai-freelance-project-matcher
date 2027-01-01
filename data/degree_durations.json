@@ -1,0 +1,51 @@
+{
+  "description": "Typical, minimum, and maximum course durations in whole years for education suggestions and validation. MBBS is stored as a whole typical year (6) with a 5-10 year range. Unknown degrees allow 0-10 years.",
+  "default": {
+    "min_years": 0,
+    "max_years": 10
+  },
+  "degrees": [
+    {
+      "names": ["B.Tech", "B.E."],
+      "typical_years": 4,
+      "min_years": 3,
+      "max_years": 8
+    },
+    {
+      "names": ["BCA", "B.Sc", "B.A", "B.Com", "BBA"],
+      "typical_years": 3,
+      "min_years": 3,
+      "max_years": 6
+    },
+    {
+      "names": ["M.Tech", "M.E.", "M.Sc", "M.A", "M.Com", "MCA", "MBA"],
+      "typical_years": 2,
+      "min_years": 1,
+      "max_years": 4
+    },
+    {
+      "names": ["MBBS"],
+      "typical_years": 6,
+      "min_years": 5,
+      "max_years": 10
+    },
+    {
+      "names": ["B.Arch"],
+      "typical_years": 5,
+      "min_years": 5,
+      "max_years": 8
+    },
+    {
+      "names": ["Diploma"],
+      "typical_years": 3,
+      "min_years": 1,
+      "max_years": 5
+    },
+    {
+      "names": ["PhD", "Ph.D."],
+      "typical_years": 4,
+      "min_years": 2,
+      "max_years": 8
+    }
+  ]
+}

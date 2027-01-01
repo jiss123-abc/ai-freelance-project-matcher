@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}Company Profile - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-7">
+        <h1 class="h3 mb-4">Company Profile</h1>
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <form method="post" novalidate>
+                    {{ form.hidden_tag() }}
+
+                    <div class="mb-3">
+                        {{ form.company_name.label(class_="form-label") }}
+                        {{ form.company_name(class_="form-control") }}
+                        {% for error in form.company_name.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    <div class="mb-3">
+                        {{ form.company_description.label(class_="form-label") }}
+                        {{ form.company_description(class_="form-control", rows="4") }}
+                        {% for error in form.company_description.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            {{ form.phone.label(class_="form-label") }}
+                            {{ form.phone(class_="form-control") }}
+                            {% for error in form.phone.errors %}
+                                <div class="text-danger small">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+                        <div class="col-md-6">
+                            {{ form.location.label(class_="form-label") }}
+                            {{ form.location(class_="form-control", autocomplete="off", data_autocomplete="places", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                            <div class="form-text">Suggestions from GeoNames (CC BY 4.0). You can type any place.</div>
+                            {% for error in form.location.errors %}
+                                <div class="text-danger small">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    {{ form.submit(class_="btn btn-primary") }}
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/typeahead.js') }}"></script>
+{% endblock %}

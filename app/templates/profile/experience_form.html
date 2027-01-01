@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}{{ heading }} - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h1 class="h3 mb-4">{{ heading }}</h1>
+                <form method="post" novalidate>
+                    {{ form.hidden_tag() }}
+
+                    <div class="mb-3">
+                        {{ form.job_title.label(class_="form-label") }}
+                        {{ form.job_title(class_="form-control", autocomplete="off", data_autocomplete="job_title", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                        {% for error in form.job_title.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    <div class="mb-3">
+                        {{ form.company_name.label(class_="form-label") }}
+                        {{ form.company_name(class_="form-control", autocomplete="off", data_autocomplete="company", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                        <div class="form-text">Suggestions come from starter data lists; you can type any value.</div>
+                    </div>
+                    <div class="mb-3">
+                        {{ form.description.label(class_="form-label") }}
+                        {{ form.description(class_="form-control", rows="3") }}
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            {{ form.start_date.label(class_="form-label") }}
+                            {{ form.start_date(class_="form-control") }}
+                            {% for error in form.start_date.errors %}
+                                <div class="text-danger small">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+                        <div class="col-md-6">
+                            {{ form.end_date.label(class_="form-label") }}
+                            {{ form.end_date(class_="form-control") }}
+                            {% for error in form.end_date.errors %}
+                                <div class="text-danger small">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    {{ form.submit(class_="btn btn-primary") }}
+                    <a class="btn btn-link" href="{{ url_for('profile.freelancer_profile') }}">Back to profile</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/typeahead.js') }}"></script>
+{% endblock %}

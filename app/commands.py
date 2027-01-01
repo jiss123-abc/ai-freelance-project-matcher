@@ -1,6 +1,7 @@
 import click
 
 from .extensions import db
+from .password_policy import password_policy_errors
 
 
 def register_commands(app):
@@ -30,10 +31,9 @@ def register_commands(app):
         password = click.prompt(
             "Password", hide_input=True, confirmation_prompt=True
         )
-        if len(password) < 8:
-            raise click.ClickException(
-                "Password must be at least 8 characters."
-            )
+        errors = password_policy_errors(password)
+        if errors:
+            raise click.ClickException(" ".join(errors))
 
         user = User(full_name=full_name, email=email, role="admin")
         user.set_password(password)

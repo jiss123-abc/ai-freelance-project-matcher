@@ -20,6 +20,7 @@ from ..extensions import db
 from ..forms import LoginForm, RegistrationForm
 from ..forms.auth import REGISTERABLE_ROLES
 from ..models import User
+from ..password_policy import PASSWORD_RULES
 
 auth_bp = Blueprint("auth", __name__)
 
@@ -78,7 +79,9 @@ def register():
                     )
                     return redirect(url_for("auth.login"))
 
-    return render_template("auth/register.html", form=form)
+    return render_template(
+        "auth/register.html", form=form, password_rules=PASSWORD_RULES
+    )
 
 
 @auth_bp.route("/login", methods=["GET", "POST"])

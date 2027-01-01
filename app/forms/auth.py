@@ -1,13 +1,27 @@
 from flask_wtf import FlaskForm
 from wtforms import PasswordField, SelectField, StringField, SubmitField
 from wtforms.fields.choices import SelectChoice
-from wtforms.validators import DataRequired, EqualTo, Length, Regexp
+from wtforms.validators import (
+    DataRequired,
+    EqualTo,
+    Length,
+    Regexp,
+    ValidationError,
+)
+
+from ..password_policy import password_policy_errors
 
 REGISTERABLE_ROLES = ("freelancer", "client")
 EMAIL_VALIDATOR = Regexp(
     r"^[^@\s]+@[^@\s]+\.[^@\s]+$",
     message="Please enter a valid email address.",
 )
+
+
+def validate_password_policy(form, field):
+    errors = password_policy_errors(field.data)
+    if errors:
+        raise ValidationError(" ".join(errors))
 
 
 class RegistrationForm(FlaskForm):
@@ -19,7 +33,8 @@ class RegistrationForm(FlaskForm):
         validators=[DataRequired(), Length(max=255), EMAIL_VALIDATOR],
     )
     password = PasswordField(
-        "Password", validators=[DataRequired(), Length(min=8)]
+        "Password",
+        validators=[DataRequired(), validate_password_policy],
     )
     confirm_password = PasswordField(
         "Confirm password",

@@ -1,37 +1,64 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
+<div class="p-4 p-md-5 mb-4 bg-white rounded-3 shadow-sm">
     <h1 class="display-5 fw-bold">AI-Powered Freelance Project Matcher</h1>
     <p class="lead">
         Clients post projects. Freelancers get ranked recommendations with
         match scores and missing skills. Admins see marketplace analytics.
     </p>
-    <a class="btn btn-primary" href="/health/db">Check database health</a>
+    <div class="d-flex flex-wrap gap-2">
+        {% if not current_user.is_authenticated %}
+            <a class="btn btn-primary" href="{{ url_for('auth.login') }}">Log in</a>
+            <a class="btn btn-outline-primary" href="{{ url_for('auth.register') }}">Register</a>
+        {% elif current_user.role == "freelancer" %}
+            <a class="btn btn-primary" href="{{ url_for('applications.recommendations') }}">View recommendations</a>
+            <a class="btn btn-outline-primary" href="{{ url_for('applications.my_applications') }}">My applications</a>
+        {% elif current_user.role == "client" %}
+            <a class="btn btn-primary" href="{{ url_for('projects.list_projects') }}">My projects</a>
+            <a class="btn btn-outline-primary" href="{{ url_for('projects.new_project') }}">Post a project</a>
+        {% elif current_user.role == "admin" %}
+            <a class="btn btn-primary" href="{{ url_for('admin.dashboard') }}">Admin home</a>
+            <a class="btn btn-outline-primary" href="{{ url_for('admin.analytics') }}">Analytics</a>
+        {% endif %}
+    </div>
 </div>
 
 <div class="row g-3">
     <div class="col-md-4">
         <div class="card h-100">
-            <div class="card-body">
-                <h5 class="card-title">Freelancers</h5>
-                <p class="card-text">Build a profile, see ranked project matches and track applications.</p>
+            <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title">Freelancers</h2>
+                <p class="card-text flex-grow-1">Build a profile, see ranked project matches and track applications.</p>
+                <div>
+                    <a class="btn btn-sm btn-outline-primary" href="{{ url_for('applications.recommendations') }}">Find projects</a>
+                </div>
             </div>
         </div>
     </div>
     <div class="col-md-4">
         <div class="card h-100">
-            <div class="card-body">
-                <h5 class="card-title">Clients</h5>
-                <p class="card-text">Post projects and review, accept or reject applicants.</p>
+            <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title">Clients</h2>
+                <p class="card-text flex-grow-1">Post projects and review, accept or reject applicants.</p>
+                <div>
+                    <a class="btn btn-sm btn-outline-primary" href="{{ url_for('projects.list_projects') }}">Manage projects</a>
+                </div>
             </div>
         </div>
     </div>
     <div class="col-md-4">
         <div class="card h-100">
-            <div class="card-body">
-                <h5 class="card-title">Admins</h5>
-                <p class="card-text">Manage users, projects and skills, and view marketplace analytics.</p>
+            <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title">Admins</h2>
+                <p class="card-text flex-grow-1">Manage users, projects and skills, and view marketplace analytics.</p>
+                <div>
+                    {% if current_user.is_authenticated and current_user.role == "admin" %}
+                        <a class="btn btn-sm btn-outline-primary" href="{{ url_for('admin.dashboard') }}">Admin home</a>
+                    {% else %}
+                        <a class="btn btn-sm btn-outline-primary" href="{{ url_for('auth.login') }}">Admin sign in</a>
+                    {% endif %}
+                </div>
             </div>
         </div>
     </div>

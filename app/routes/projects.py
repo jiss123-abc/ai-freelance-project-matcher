@@ -149,7 +149,7 @@ def close_project(project_id):
     project = get_owned_project(project_id, profile)
     project.status = "closed"
     db.session.commit()
-    flash("Project closed.", "info")
+    flash("Project closed.", "success")
     return redirect(url_for("projects.list_projects"))
 
 
@@ -166,5 +166,5 @@ def delete_project(project_id):
     project = get_owned_project(project_id, profile)
     db.session.delete(project)
     db.session.commit()
-    flash("Project deleted.", "info")
+    flash("Project deleted.", "success")
     return redirect(url_for("projects.list_projects"))

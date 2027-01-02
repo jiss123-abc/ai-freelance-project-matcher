@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}{{ heading }} - Admin - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-7">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h1 class="h3 mb-4">{{ heading }}</h1>
+                <form method="post" novalidate>
+                    {{ form.hidden_tag() }}
+
+                    <div class="mb-3">
+                        {{ form.skill_name.label(class_="form-label") }}
+                        {{ form.skill_name(class_="form-control") }}
+                        {% for error in form.skill_name.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    <div class="mb-4">
+                        {{ form.skill_type.label(class_="form-label") }}
+                        {{ form.skill_type(class_="form-control", placeholder="e.g. language, database, tool") }}
+                        {% for error in form.skill_type.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+
+                    {{ form.submit(class_="btn btn-primary") }}
+                    <a class="btn btn-link" href="{{ url_for('admin.skills') }}">Back to skills</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -8,19 +8,19 @@
         <div class="card shadow-sm">
             <div class="card-body">
                 <h1 class="h3 mb-4">{{ heading }}</h1>
-                <form method="post" novalidate>
+                <form method="post" novalidate data-experience-form data-today="{{ today }}">
                     {{ form.hidden_tag() }}
 
                     <div class="mb-3">
                         {{ form.job_title.label(class_="form-label") }}
-                        {{ form.job_title(class_="form-control", autocomplete="off", data_autocomplete="job_title", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                        {{ form.job_title(class_="form-control", autocomplete="off", data_autocomplete="job_title", data_min_query_length="1", data_suggestions_url=url_for('suggestions.suggestions')) }}
                         {% for error in form.job_title.errors %}
                             <div class="text-danger small">{{ error }}</div>
                         {% endfor %}
                     </div>
                     <div class="mb-3">
                         {{ form.company_name.label(class_="form-label") }}
-                        {{ form.company_name(class_="form-control", autocomplete="off", data_autocomplete="company", data_suggestions_url=url_for('suggestions.suggestions')) }}
+                        {{ form.company_name(class_="form-control", autocomplete="off", data_autocomplete="company", data_min_query_length="1", data_suggestions_url=url_for('suggestions.suggestions')) }}
                         <div class="form-text">Suggestions come from starter data lists; you can type any value.</div>
                     </div>
                     <div class="mb-3">
@@ -30,18 +30,22 @@
                     <div class="row g-3 mb-3">
                         <div class="col-md-6">
                             {{ form.start_date.label(class_="form-label") }}
-                            {{ form.start_date(class_="form-control") }}
-                            {% for error in form.start_date.errors %}
-                                <div class="text-danger small">{{ error }}</div>
-                            {% endfor %}
+                            {{ form.start_date(class_="form-control", max=today, required=True) }}
+                            <div class="text-danger small" data-date-error="start_date">{% for error in form.start_date.errors %}<div>{{ error }}</div>{% endfor %}</div>
                         </div>
                         <div class="col-md-6">
                             {{ form.end_date.label(class_="form-label") }}
-                            {{ form.end_date(class_="form-control") }}
-                            {% for error in form.end_date.errors %}
-                                <div class="text-danger small">{{ error }}</div>
-                            {% endfor %}
+                            {{ form.end_date(class_="form-control", max=today, min=(form.start_date.data.isoformat() if form.start_date.data else none), disabled=form.currently_working.data) }}
+                            <div class="text-danger small" data-date-error="end_date">{% for error in form.end_date.errors %}<div>{{ error }}</div>{% endfor %}</div>
                         </div>
+                    </div>
+                    <div class="form-check mb-4">
+                        {{ form.currently_working(class_="form-check-input") }}
+                        {{ form.currently_working.label(class_="form-check-label") }}
+                        <div class="form-text">When checked, End date is cleared, disabled and saved as empty.</div>
+                        {% for error in form.currently_working.errors %}
+                            <div class="text-danger small">{{ error }}</div>
+                        {% endfor %}
                     </div>
 
                     {{ form.submit(class_="btn btn-primary") }}
@@ -55,4 +59,5 @@
 
 {% block scripts %}
 <script src="{{ url_for('static', filename='js/typeahead.js') }}"></script>
+<script src="{{ url_for('static', filename='js/experience.js') }}"></script>
 {% endblock %}

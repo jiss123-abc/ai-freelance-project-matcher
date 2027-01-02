@@ -1,0 +1,3479 @@
+{
+  "is_sample_data": true,
+  "dataset_name": "Freelance Project Matcher demo dataset",
+  "description": "SAMPLE DATA ONLY. All people, companies, projects and applications in this file are fictional and intended for demonstration and testing. Emails use the reserved @example.com domain.",
+  "notice": "Sample data - all names, companies, profiles and projects are fictional demo records.",
+  "skills": [
+    {
+      "name": "Accessibility",
+      "type": "design"
+    },
+    {
+      "name": "Accounting",
+      "type": "accounting"
+    },
+    {
+      "name": "Accounts Payable",
+      "type": "accounting"
+    },
+    {
+      "name": "Accounts Receivable",
+      "type": "accounting"
+    },
+    {
+      "name": "Adobe Illustrator",
+      "type": "tool"
+    },
+    {
+      "name": "Adobe Photoshop",
+      "type": "tool"
+    },
+    {
+      "name": "After Effects",
+      "type": "tool"
+    },
+    {
+      "name": "AP Style",
+      "type": "writing"
+    },
+    {
+      "name": "Auditing",
+      "type": "accounting"
+    },
+    {
+      "name": "AWS",
+      "type": "cloud"
+    },
+    {
+      "name": "Blog Writing",
+      "type": "writing"
+    },
+    {
+      "name": "Bookkeeping",
+      "type": "accounting"
+    },
+    {
+      "name": "Brand Identity",
+      "type": "branding"
+    },
+    {
+      "name": "Brand Strategy",
+      "type": "strategy"
+    },
+    {
+      "name": "Budgeting",
+      "type": "accounting"
+    },
+    {
+      "name": "Campaign Management",
+      "type": "marketing"
+    },
+    {
+      "name": "Canva",
+      "type": "tool"
+    },
+    {
+      "name": "Content Marketing",
+      "type": "marketing"
+    },
+    {
+      "name": "Content Strategy",
+      "type": "strategy"
+    },
+    {
+      "name": "Content Writing",
+      "type": "writing"
+    },
+    {
+      "name": "Copywriting",
+      "type": "writing"
+    },
+    {
+      "name": "CRM",
+      "type": "tool"
+    },
+    {
+      "name": "CSS",
+      "type": "styling"
+    },
+    {
+      "name": "Data Analysis",
+      "type": "analytics"
+    },
+    {
+      "name": "Design Systems",
+      "type": "design"
+    },
+    {
+      "name": "Digital Marketing",
+      "type": "marketing"
+    },
+    {
+      "name": "Django",
+      "type": "framework"
+    },
+    {
+      "name": "Docker",
+      "type": "tool"
+    },
+    {
+      "name": "Editing",
+      "type": "writing"
+    },
+    {
+      "name": "Email Marketing",
+      "type": "marketing"
+    },
+    {
+      "name": "Excel",
+      "type": "tool"
+    },
+    {
+      "name": "Figma",
+      "type": "tool"
+    },
+    {
+      "name": "Financial Analysis",
+      "type": "accounting"
+    },
+    {
+      "name": "Financial Reporting",
+      "type": "accounting"
+    },
+    {
+      "name": "Flask",
+      "type": "framework"
+    },
+    {
+      "name": "Git",
+      "type": "tool"
+    },
+    {
+      "name": "Google Ads",
+      "type": "marketing"
+    },
+    {
+      "name": "Grant Writing",
+      "type": "writing"
+    },
+    {
+      "name": "GST",
+      "type": "accounting"
+    },
+    {
+      "name": "HTML",
+      "type": "markup"
+    },
+    {
+      "name": "Inventory Accounting",
+      "type": "accounting"
+    },
+    {
+      "name": "Java",
+      "type": "language"
+    },
+    {
+      "name": "JavaScript",
+      "type": "language"
+    },
+    {
+      "name": "Linux",
+      "type": "tool"
+    },
+    {
+      "name": "Logo Design",
+      "type": "branding"
+    },
+    {
+      "name": "Market Research",
+      "type": "research"
+    },
+    {
+      "name": "Marketing Analytics",
+      "type": "analytics"
+    },
+    {
+      "name": "Motion Graphics",
+      "type": "design"
+    },
+    {
+      "name": "MySQL",
+      "type": "database"
+    },
+    {
+      "name": "Node.js",
+      "type": "runtime"
+    },
+    {
+      "name": "Pandas",
+      "type": "library"
+    },
+    {
+      "name": "Payroll",
+      "type": "accounting"
+    },
+    {
+      "name": "PostgreSQL",
+      "type": "database"
+    },
+    {
+      "name": "Proofreading",
+      "type": "writing"
+    },
+    {
+      "name": "Prototyping",
+      "type": "design"
+    },
+    {
+      "name": "Python",
+      "type": "language"
+    },
+    {
+      "name": "QuickBooks",
+      "type": "tool"
+    },
+    {
+      "name": "React",
+      "type": "framework"
+    },
+    {
+      "name": "Research",
+      "type": "research"
+    },
+    {
+      "name": "REST APIs",
+      "type": "api"
+    },
+    {
+      "name": "Scriptwriting",
+      "type": "writing"
+    },
+    {
+      "name": "SEM",
+      "type": "marketing"
+    },
+    {
+      "name": "SEO",
+      "type": "marketing"
+    },
+    {
+      "name": "SEO Writing",
+      "type": "writing"
+    },
+    {
+      "name": "Social Media Marketing",
+      "type": "marketing"
+    },
+    {
+      "name": "Spring Boot",
+      "type": "framework"
+    },
+    {
+      "name": "SQL",
+      "type": "database"
+    },
+    {
+      "name": "Storytelling",
+      "type": "writing"
+    },
+    {
+      "name": "Tally",
+      "type": "tool"
+    },
+    {
+      "name": "Taxation",
+      "type": "accounting"
+    },
+    {
+      "name": "Technical Writing",
+      "type": "writing"
+    },
+    {
+      "name": "Typography",
+      "type": "design"
+    },
+    {
+      "name": "UI Design",
+      "type": "design"
+    },
+    {
+      "name": "UX Research",
+      "type": "research"
+    },
+    {
+      "name": "Wireframing",
+      "type": "design"
+    }
+  ],
+  "freelancers": [
+    {
+      "full_name": "Arjun Nair",
+      "email": "arjun.nair@example.com",
+      "location": "Kochi, Kerala",
+      "bio": "Full-stack software developer with hands-on experience in Python, Flask, React, MySQL. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "Python",
+        "Flask",
+        "React",
+        "MySQL",
+        "REST APIs"
+      ],
+      "education": [
+        {
+          "institution": "Cochin Institute of Applied Technology",
+          "degree": "B.Tech",
+          "field_of_study": "Computer Science",
+          "start_year": 2011,
+          "end_year": 2014
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Software Developer",
+          "company_name": "Nila Software Labs",
+          "description": "Delivered software delivery projects using Python, Flask, React, MySQL, REST APIs. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2015-06-01",
+          "end_date": "2017-12-31"
+        },
+        {
+          "job_title": "Backend Engineer",
+          "company_name": "Veridian Systems",
+          "description": "Supported software delivery projects with Python, Flask, React, focusing on reliable delivery, review and client communication.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Sneha Pillai",
+      "email": "sneha.pillai@example.com",
+      "location": "Thiruvananthapuram, Kerala",
+      "bio": "Full-stack software developer with hands-on experience in Python, JavaScript, React, Pandas. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "React",
+        "Pandas"
+      ],
+      "education": [
+        {
+          "institution": "Malabar School of Design",
+          "degree": "BCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2012,
+          "end_year": 2015
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Backend Engineer",
+          "company_name": "Coral Pixel Studio",
+          "description": "Delivered software delivery projects using Python, JavaScript, React, Pandas. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2016-06-01",
+          "end_date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Rahul Menon",
+      "email": "rahul.menon@example.com",
+      "location": "Kozhikode, Kerala",
+      "bio": "Full-stack software developer with hands-on experience in PostgreSQL, Django, REST APIs, Docker. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "PostgreSQL",
+        "Django",
+        "REST APIs",
+        "Docker"
+      ],
+      "education": [
+        {
+          "institution": "Travancore Arts College",
+          "degree": "MCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2013,
+          "end_year": 2016
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Frontend Developer",
+          "company_name": "Monsoon Line Media",
+          "description": "Delivered software delivery projects using PostgreSQL, Django, REST APIs, Docker. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        },
+        {
+          "job_title": "Full Stack Developer",
+          "company_name": "Peakframe Analytics",
+          "description": "Supported software delivery projects with PostgreSQL, Django, REST APIs, focusing on reliable delivery, review and client communication.",
+          "start_date": "2019-06-01",
+          "end_date": "2021-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Divya Krishnan",
+      "email": "divya.krishnan@example.com",
+      "location": "Bengaluru, Karnataka",
+      "bio": "Full-stack software developer with hands-on experience in React, Docker, AWS, Git. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "React",
+        "Docker",
+        "AWS",
+        "Git",
+        "Linux"
+      ],
+      "education": [
+        {
+          "institution": "Sahyadri Business School",
+          "degree": "B.Tech",
+          "field_of_study": "Computer Science",
+          "start_year": 2014,
+          "end_year": 2017
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Full Stack Developer",
+          "company_name": "Quillon Design Works",
+          "description": "Delivered software delivery projects using React, Docker, AWS, Git, Linux. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2018-06-01",
+          "end_date": "2020-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Karthik Subramanian",
+      "email": "karthik.subramanian@example.com",
+      "location": "Chennai, Tamil Nadu",
+      "bio": "Full-stack software developer with hands-on experience in SQL, REST APIs, Java, Spring Boot. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "SQL",
+        "REST APIs",
+        "Java",
+        "Spring Boot"
+      ],
+      "education": [
+        {
+          "institution": "Deccan Institute of Commerce",
+          "degree": "BCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2015,
+          "end_year": 2018
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Software Developer",
+          "company_name": "Grove & Grid Marketing",
+          "description": "Delivered software delivery projects using SQL, REST APIs, Java, Spring Boot. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2019-06-01",
+          "end_date": "2021-12-31"
+        },
+        {
+          "job_title": "Backend Engineer",
+          "company_name": "Lotus Ledger Associates",
+          "description": "Supported software delivery projects with SQL, REST APIs, Java, focusing on reliable delivery, review and client communication.",
+          "start_date": "2021-06-01",
+          "end_date": "2023-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Ayesha Rahman",
+      "email": "ayesha.rahman@example.com",
+      "location": "Hyderabad, Telangana",
+      "bio": "Full-stack software developer with hands-on experience in Python, SQL, Pandas, Data Analysis. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Data Analysis"
+      ],
+      "education": [
+        {
+          "institution": "Cauvery School of Communication",
+          "degree": "MCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2016,
+          "end_year": 2019
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Backend Engineer",
+          "company_name": "Cinnamon Bay Retail",
+          "description": "Delivered software delivery projects using Python, SQL, Pandas, Data Analysis. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2020-06-01",
+          "end_date": "2022-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Vivek Deshpande",
+      "email": "vivek.deshpande@example.com",
+      "location": "Pune, Maharashtra",
+      "bio": "Full-stack software developer with hands-on experience in JavaScript, MySQL, REST APIs, HTML. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "JavaScript",
+        "MySQL",
+        "REST APIs",
+        "HTML",
+        "CSS"
+      ],
+      "education": [
+        {
+          "institution": "Western Ghats University",
+          "degree": "B.Tech",
+          "field_of_study": "Computer Science",
+          "start_year": 2017,
+          "end_year": 2020
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Frontend Developer",
+          "company_name": "Moonlit Studio",
+          "description": "Delivered software delivery projects using JavaScript, MySQL, REST APIs, HTML, CSS. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2021-06-01",
+          "end_date": "2023-12-31"
+        },
+        {
+          "job_title": "Full Stack Developer",
+          "company_name": "Cedarwick Services",
+          "description": "Supported software delivery projects with JavaScript, MySQL, REST APIs, focusing on reliable delivery, review and client communication.",
+          "start_date": "2023-06-01",
+          "end_date": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Neha Kapoor",
+      "email": "neha.kapoor@example.com",
+      "location": "Delhi",
+      "bio": "Full-stack software developer with hands-on experience in JavaScript, Node.js, PostgreSQL, REST APIs. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "JavaScript",
+        "Node.js",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "education": [
+        {
+          "institution": "Kaveri Technical University",
+          "degree": "BCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2018,
+          "end_year": 2021
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Full Stack Developer",
+          "company_name": "Indigo Sparrow Media",
+          "description": "Delivered software delivery projects using JavaScript, Node.js, PostgreSQL, REST APIs. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2022-06-01",
+          "end_date": "2024-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Sohail Khan",
+      "email": "sohail.khan@example.com",
+      "location": "Kochi, Kerala",
+      "bio": "Full-stack software developer with hands-on experience in Python, Flask, MySQL, HTML. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "HTML"
+      ],
+      "education": [
+        {
+          "institution": "Lotus Business Academy",
+          "degree": "MCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2019,
+          "end_year": 2022
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Software Developer",
+          "company_name": "Veridian Systems",
+          "description": "Delivered software delivery projects using Python, Flask, MySQL, HTML. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2023-06-01",
+          "end_date": "2025-12-31"
+        },
+        {
+          "job_title": "Backend Engineer",
+          "company_name": "Coral Pixel Studio",
+          "description": "Supported software delivery projects with Python, Flask, MySQL, focusing on reliable delivery, review and client communication.",
+          "start_date": "2025-06-01",
+          "end_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Ritu Sharma",
+      "email": "ritu.sharma@example.com",
+      "location": "Jaipur, Rajasthan",
+      "bio": "Full-stack software developer with hands-on experience in REST APIs, Docker, AWS, Git. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "REST APIs",
+        "Docker",
+        "AWS",
+        "Git",
+        "Linux"
+      ],
+      "education": [
+        {
+          "institution": "Blue Harbour Institute",
+          "degree": "B.Tech",
+          "field_of_study": "Computer Science",
+          "start_year": 2011,
+          "end_year": 2014
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Backend Engineer",
+          "company_name": "Harbourlight Foods",
+          "description": "Delivered software delivery projects using REST APIs, Docker, AWS, Git, Linux. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2015-06-01",
+          "end_date": "2017-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Aditya Bose",
+      "email": "aditya.bose@example.com",
+      "location": "Kolkata, West Bengal",
+      "bio": "Full-stack software developer with hands-on experience in SQL, HTML, Java, Spring Boot. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "SQL",
+        "HTML",
+        "Java",
+        "Spring Boot"
+      ],
+      "education": [
+        {
+          "institution": "Cochin Institute of Applied Technology",
+          "degree": "BCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2012,
+          "end_year": 2015
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Frontend Developer",
+          "company_name": "Peakframe Analytics",
+          "description": "Delivered software delivery projects using SQL, HTML, Java, Spring Boot. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2016-06-01",
+          "end_date": "2018-12-31"
+        },
+        {
+          "job_title": "Full Stack Developer",
+          "company_name": "Quillon Design Works",
+          "description": "Supported software delivery projects with SQL, HTML, Java, focusing on reliable delivery, review and client communication.",
+          "start_date": "2018-06-01",
+          "end_date": "2020-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Meenakshi Warrier",
+      "email": "meenakshi.warrier@example.com",
+      "location": "Thrissur, Kerala",
+      "bio": "Full-stack software developer with hands-on experience in Python, AWS, Pandas, Data Analysis. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Web applications, clean APIs, data storytelling and practical automation.",
+      "preferred_work_areas": "IT projects, client collaboration and software delivery projects.",
+      "skills": [
+        "Python",
+        "AWS",
+        "Pandas",
+        "Data Analysis"
+      ],
+      "education": [
+        {
+          "institution": "Malabar School of Design",
+          "degree": "MCA",
+          "field_of_study": "Computer Applications",
+          "start_year": 2013,
+          "end_year": 2016
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Full Stack Developer",
+          "company_name": "Tidewater Publishing",
+          "description": "Delivered software delivery projects using Python, AWS, Pandas, Data Analysis. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Anjali Varma",
+      "email": "anjali.varma@example.com",
+      "location": "Kochi, Kerala",
+      "bio": "Product and brand designer with hands-on experience in UI Design, UX Research, Figma, Wireframing. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "UI Design",
+        "UX Research",
+        "Figma",
+        "Wireframing",
+        "Prototyping",
+        "Accessibility"
+      ],
+      "education": [
+        {
+          "institution": "Travancore Arts College",
+          "degree": "Bachelor of Design",
+          "field_of_study": "Visual Communication",
+          "start_year": 2013,
+          "end_year": 2017
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "UI Designer",
+          "company_name": "Lotus Ledger Associates",
+          "description": "Delivered design and branding projects using UI Design, UX Research, Figma, Wireframing, Prototyping, Accessibility. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2018-06-01",
+          "end_date": "2020-12-31"
+        },
+        {
+          "job_title": "Visual Designer",
+          "company_name": "Cinnamon Bay Retail",
+          "description": "Supported design and branding projects with UI Design, UX Research, Figma, focusing on reliable delivery, review and client communication.",
+          "start_date": "2020-06-01",
+          "end_date": "2022-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Farhan Ali",
+      "email": "farhan.ali@example.com",
+      "location": "Kozhikode, Kerala",
+      "bio": "Product and brand designer with hands-on experience in Figma, Brand Identity, Logo Design, Typography. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "Figma",
+        "Brand Identity",
+        "Logo Design",
+        "Typography"
+      ],
+      "education": [
+        {
+          "institution": "Sahyadri Business School",
+          "degree": "B.A.",
+          "field_of_study": "Visual Communication",
+          "start_year": 2014,
+          "end_year": 2018
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Visual Designer",
+          "company_name": "Atlas Fern Technologies",
+          "description": "Delivered design and branding projects using Figma, Brand Identity, Logo Design, Typography. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2019-06-01",
+          "end_date": "2021-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Ishaan Chatterjee",
+      "email": "ishaan.chatterjee@example.com",
+      "location": "Kolkata, West Bengal",
+      "bio": "Product and brand designer with hands-on experience in UX Research, Adobe Illustrator, Wireframing, Prototyping. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "UX Research",
+        "Adobe Illustrator",
+        "Wireframing",
+        "Prototyping",
+        "Brand Identity",
+        "Logo Design"
+      ],
+      "education": [
+        {
+          "institution": "Deccan Institute of Commerce",
+          "degree": "B.Des.",
+          "field_of_study": "Interaction Design",
+          "start_year": 2015,
+          "end_year": 2019
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "UX Designer",
+          "company_name": "Cedarwick Services",
+          "description": "Delivered design and branding projects using UX Research, Adobe Illustrator, Wireframing, Prototyping, Brand Identity, Logo Design. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2020-06-01",
+          "end_date": "2022-12-31"
+        },
+        {
+          "job_title": "Brand Designer",
+          "company_name": "Indigo Sparrow Media",
+          "description": "Supported design and branding projects with UX Research, Adobe Illustrator, Wireframing, focusing on reliable delivery, review and client communication.",
+          "start_date": "2022-06-01",
+          "end_date": "2024-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Priya Ramachandran",
+      "email": "priya.ramachandran@example.com",
+      "location": "Chennai, Tamil Nadu",
+      "bio": "Product and brand designer with hands-on experience in UI Design, Figma, Typography, Design Systems. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "UI Design",
+        "Figma",
+        "Typography",
+        "Design Systems",
+        "Accessibility"
+      ],
+      "education": [
+        {
+          "institution": "Cauvery School of Communication",
+          "degree": "Bachelor of Design",
+          "field_of_study": "Visual Communication",
+          "start_year": 2016,
+          "end_year": 2020
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Brand Designer",
+          "company_name": "Nila Software Labs",
+          "description": "Delivered design and branding projects using UI Design, Figma, Typography, Design Systems, Accessibility. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2021-06-01",
+          "end_date": "2023-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Haritha Balan",
+      "email": "haritha.balan@example.com",
+      "location": "Kollam, Kerala",
+      "bio": "Product and brand designer with hands-on experience in UX Research, Adobe Photoshop, Adobe Illustrator, Typography. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "UX Research",
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Typography"
+      ],
+      "education": [
+        {
+          "institution": "Western Ghats University",
+          "degree": "B.A.",
+          "field_of_study": "Visual Communication",
+          "start_year": 2017,
+          "end_year": 2021
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "UI Designer",
+          "company_name": "Coral Pixel Studio",
+          "description": "Delivered design and branding projects using UX Research, Adobe Photoshop, Adobe Illustrator, Typography. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2022-06-01",
+          "end_date": "2024-12-31"
+        },
+        {
+          "job_title": "Visual Designer",
+          "company_name": "Harbourlight Foods",
+          "description": "Supported design and branding projects with UX Research, Adobe Photoshop, Adobe Illustrator, focusing on reliable delivery, review and client communication.",
+          "start_date": "2024-06-01",
+          "end_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Tanvi Mehta",
+      "email": "tanvi.mehta@example.com",
+      "location": "Ahmedabad, Gujarat",
+      "bio": "Product and brand designer with hands-on experience in Figma, Adobe Illustrator, Logo Design, Typography. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "Figma",
+        "Adobe Illustrator",
+        "Logo Design",
+        "Typography"
+      ],
+      "education": [
+        {
+          "institution": "Kaveri Technical University",
+          "degree": "B.Des.",
+          "field_of_study": "Interaction Design",
+          "start_year": 2018,
+          "end_year": 2022
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Visual Designer",
+          "company_name": "Monsoon Line Media",
+          "description": "Delivered design and branding projects using Figma, Adobe Illustrator, Logo Design, Typography. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2023-06-01",
+          "end_date": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Joel Mathew",
+      "email": "joel.mathew@example.com",
+      "location": "Kottayam, Kerala",
+      "bio": "Product and brand designer with hands-on experience in UI Design, Figma, Adobe Photoshop, Wireframing. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "UI Design",
+        "Figma",
+        "Adobe Photoshop",
+        "Wireframing",
+        "Prototyping"
+      ],
+      "education": [
+        {
+          "institution": "Lotus Business Academy",
+          "degree": "Bachelor of Design",
+          "field_of_study": "Visual Communication",
+          "start_year": 2010,
+          "end_year": 2014
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "UX Designer",
+          "company_name": "Quillon Design Works",
+          "description": "Delivered design and branding projects using UI Design, Figma, Adobe Photoshop, Wireframing, Prototyping. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2015-06-01",
+          "end_date": "2017-12-31"
+        },
+        {
+          "job_title": "Brand Designer",
+          "company_name": "Tidewater Publishing",
+          "description": "Supported design and branding projects with UI Design, Figma, Adobe Photoshop, focusing on reliable delivery, review and client communication.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Rhea D'Souza",
+      "email": "rhea.dsouza@example.com",
+      "location": "Mumbai, Maharashtra",
+      "bio": "Product and brand designer with hands-on experience in Adobe Illustrator, Motion Graphics, After Effects, Canva. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accessible interfaces, visual identity, design systems and thoughtful typography.",
+      "preferred_work_areas": "Design projects, client collaboration and design and branding projects.",
+      "skills": [
+        "Adobe Illustrator",
+        "Motion Graphics",
+        "After Effects",
+        "Canva"
+      ],
+      "education": [
+        {
+          "institution": "Blue Harbour Institute",
+          "degree": "B.A.",
+          "field_of_study": "Visual Communication",
+          "start_year": 2011,
+          "end_year": 2015
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Brand Designer",
+          "company_name": "Grove & Grid Marketing",
+          "description": "Delivered design and branding projects using Adobe Illustrator, Motion Graphics, After Effects, Canva. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2016-06-01",
+          "end_date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Nandini Iyer",
+      "email": "nandini.iyer@example.com",
+      "location": "Bengaluru, Karnataka",
+      "bio": "Content writer and editor with hands-on experience in SEO Writing, Blog Writing, Editing, Proofreading. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Clear explanations, useful research, editorial quality and brand stories.",
+      "preferred_work_areas": "Writing projects, client collaboration and editorial and content projects.",
+      "skills": [
+        "SEO Writing",
+        "Blog Writing",
+        "Editing",
+        "Proofreading"
+      ],
+      "education": [
+        {
+          "institution": "Cochin Institute of Applied Technology",
+          "degree": "B.A.",
+          "field_of_study": "Mass Communication",
+          "start_year": 2013,
+          "end_year": 2016
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Content Writer",
+          "company_name": "Cinnamon Bay Retail",
+          "description": "Delivered editorial and content projects using SEO Writing, Blog Writing, Editing, Proofreading. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        },
+        {
+          "job_title": "Technical Writer",
+          "company_name": "Atlas Fern Technologies",
+          "description": "Supported editorial and content projects with SEO Writing, Blog Writing, Editing, focusing on reliable delivery, review and client communication.",
+          "start_date": "2019-06-01",
+          "end_date": "2021-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Fathima Rasheed",
+      "email": "fathima.rasheed@example.com",
+      "location": "Thiruvananthapuram, Kerala",
+      "bio": "Content writer and editor with hands-on experience in Copywriting, Technical Writing, Editing, Storytelling. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Clear explanations, useful research, editorial quality and brand stories.",
+      "preferred_work_areas": "Writing projects, client collaboration and editorial and content projects.",
+      "skills": [
+        "Copywriting",
+        "Technical Writing",
+        "Editing",
+        "Storytelling",
+        "Content Strategy"
+      ],
+      "education": [
+        {
+          "institution": "Malabar School of Design",
+          "degree": "B.A.",
+          "field_of_study": "English Literature",
+          "start_year": 2014,
+          "end_year": 2017
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Technical Writer",
+          "company_name": "Moonlit Studio",
+          "description": "Delivered editorial and content projects using Copywriting, Technical Writing, Editing, Storytelling, Content Strategy. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2018-06-01",
+          "end_date": "2020-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Siddharth Joshi",
+      "email": "siddharth.joshi@example.com",
+      "location": "Pune, Maharashtra",
+      "bio": "Content writer and editor with hands-on experience in Editing, Proofreading, Storytelling, Grant Writing. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Clear explanations, useful research, editorial quality and brand stories.",
+      "preferred_work_areas": "Writing projects, client collaboration and editorial and content projects.",
+      "skills": [
+        "Editing",
+        "Proofreading",
+        "Storytelling",
+        "Grant Writing",
+        "Research",
+        "AP Style"
+      ],
+      "education": [
+        {
+          "institution": "Travancore Arts College",
+          "degree": "M.A.",
+          "field_of_study": "Journalism",
+          "start_year": 2015,
+          "end_year": 2018
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Copywriter",
+          "company_name": "Indigo Sparrow Media",
+          "description": "Delivered editorial and content projects using Editing, Proofreading, Storytelling, Grant Writing, Research, AP Style. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2019-06-01",
+          "end_date": "2021-12-31"
+        },
+        {
+          "job_title": "Editor",
+          "company_name": "Nila Software Labs",
+          "description": "Supported editorial and content projects with Editing, Proofreading, Storytelling, focusing on reliable delivery, review and client communication.",
+          "start_date": "2021-06-01",
+          "end_date": "2023-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Lakshmi Prasad",
+      "email": "lakshmi.prasad@example.com",
+      "location": "Thrissur, Kerala",
+      "bio": "Content writer and editor with hands-on experience in Copywriting, Content Writing, Storytelling, Content Strategy. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Clear explanations, useful research, editorial quality and brand stories.",
+      "preferred_work_areas": "Writing projects, client collaboration and editorial and content projects.",
+      "skills": [
+        "Copywriting",
+        "Content Writing",
+        "Storytelling",
+        "Content Strategy"
+      ],
+      "education": [
+        {
+          "institution": "Sahyadri Business School",
+          "degree": "B.A.",
+          "field_of_study": "Mass Communication",
+          "start_year": 2016,
+          "end_year": 2019
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Editor",
+          "company_name": "Veridian Systems",
+          "description": "Delivered editorial and content projects using Copywriting, Content Writing, Storytelling, Content Strategy. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2020-06-01",
+          "end_date": "2022-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Imran Sheikh",
+      "email": "imran.sheikh@example.com",
+      "location": "Hyderabad, Telangana",
+      "bio": "Content writer and editor with hands-on experience in SEO Writing, Editing, Scriptwriting, Research. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Clear explanations, useful research, editorial quality and brand stories.",
+      "preferred_work_areas": "Writing projects, client collaboration and editorial and content projects.",
+      "skills": [
+        "SEO Writing",
+        "Editing",
+        "Scriptwriting",
+        "Research",
+        "Content Strategy"
+      ],
+      "education": [
+        {
+          "institution": "Deccan Institute of Commerce",
+          "degree": "B.A.",
+          "field_of_study": "English Literature",
+          "start_year": 2017,
+          "end_year": 2020
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Content Writer",
+          "company_name": "Harbourlight Foods",
+          "description": "Delivered editorial and content projects using SEO Writing, Editing, Scriptwriting, Research, Content Strategy. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2021-06-01",
+          "end_date": "2023-12-31"
+        },
+        {
+          "job_title": "Technical Writer",
+          "company_name": "Monsoon Line Media",
+          "description": "Supported editorial and content projects with SEO Writing, Editing, Scriptwriting, focusing on reliable delivery, review and client communication.",
+          "start_date": "2023-06-01",
+          "end_date": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Kavya Suresh",
+      "email": "kavya.suresh@example.com",
+      "location": "Kannur, Kerala",
+      "bio": "Content writer and editor with hands-on experience in Copywriting, Proofreading, Content Strategy, AP Style. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Clear explanations, useful research, editorial quality and brand stories.",
+      "preferred_work_areas": "Writing projects, client collaboration and editorial and content projects.",
+      "skills": [
+        "Copywriting",
+        "Proofreading",
+        "Content Strategy",
+        "AP Style"
+      ],
+      "education": [
+        {
+          "institution": "Cauvery School of Communication",
+          "degree": "M.A.",
+          "field_of_study": "Journalism",
+          "start_year": 2018,
+          "end_year": 2021
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Technical Writer",
+          "company_name": "Peakframe Analytics",
+          "description": "Delivered editorial and content projects using Copywriting, Proofreading, Content Strategy, AP Style. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2022-06-01",
+          "end_date": "2024-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Ankit Verma",
+      "email": "ankit.verma@example.com",
+      "location": "Delhi",
+      "bio": "Content writer and editor with hands-on experience in Copywriting, Technical Writing, Editing, Research. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Clear explanations, useful research, editorial quality and brand stories.",
+      "preferred_work_areas": "Writing projects, client collaboration and editorial and content projects.",
+      "skills": [
+        "Copywriting",
+        "Technical Writing",
+        "Editing",
+        "Research"
+      ],
+      "education": [
+        {
+          "institution": "Western Ghats University",
+          "degree": "B.A.",
+          "field_of_study": "Mass Communication",
+          "start_year": 2019,
+          "end_year": 2022
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Copywriter",
+          "company_name": "Tidewater Publishing",
+          "description": "Delivered editorial and content projects using Copywriting, Technical Writing, Editing, Research. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2023-06-01",
+          "end_date": "2025-12-31"
+        },
+        {
+          "job_title": "Editor",
+          "company_name": "Grove & Grid Marketing",
+          "description": "Supported editorial and content projects with Copywriting, Technical Writing, Editing, focusing on reliable delivery, review and client communication.",
+          "start_date": "2025-06-01",
+          "end_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Nikhil Varma",
+      "email": "nikhil.varma@example.com",
+      "location": "Kochi, Kerala",
+      "bio": "Digital marketing specialist with hands-on experience in SEO, Google Ads, Social Media Marketing, Email Marketing. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Customer research, organic growth, campaign planning and measurable results.",
+      "preferred_work_areas": "Marketing projects, client collaboration and marketing and campaign projects.",
+      "skills": [
+        "SEO",
+        "Google Ads",
+        "Social Media Marketing",
+        "Email Marketing",
+        "Market Research",
+        "Campaign Management"
+      ],
+      "education": [
+        {
+          "institution": "Kaveri Technical University",
+          "degree": "BBA",
+          "field_of_study": "Marketing",
+          "start_year": 2011,
+          "end_year": 2014
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Marketing Specialist",
+          "company_name": "Lotus Ledger Associates",
+          "description": "Delivered marketing and campaign projects using SEO, Google Ads, Social Media Marketing, Email Marketing, Market Research, Campaign Management. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2015-06-01",
+          "end_date": "2017-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Shreya Ghosh",
+      "email": "shreya.ghosh@example.com",
+      "location": "Kolkata, West Bengal",
+      "bio": "Digital marketing specialist with hands-on experience in Digital Marketing, SEO, SEM, Social Media Marketing. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Customer research, organic growth, campaign planning and measurable results.",
+      "preferred_work_areas": "Marketing projects, client collaboration and marketing and campaign projects.",
+      "skills": [
+        "Digital Marketing",
+        "SEO",
+        "SEM",
+        "Social Media Marketing",
+        "Content Marketing",
+        "Campaign Management",
+        "CRM"
+      ],
+      "education": [
+        {
+          "institution": "Lotus Business Academy",
+          "degree": "MBA",
+          "field_of_study": "Marketing",
+          "start_year": 2012,
+          "end_year": 2015
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Digital Marketing Executive",
+          "company_name": "Atlas Fern Technologies",
+          "description": "Delivered marketing and campaign projects using Digital Marketing, SEO, SEM, Social Media Marketing, Content Marketing, Campaign Management, CRM. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2016-06-01",
+          "end_date": "2018-12-31"
+        },
+        {
+          "job_title": "SEO Analyst",
+          "company_name": "Moonlit Studio",
+          "description": "Supported marketing and campaign projects with Digital Marketing, SEO, SEM, focusing on reliable delivery, review and client communication.",
+          "start_date": "2018-06-01",
+          "end_date": "2020-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Arun Chandran",
+      "email": "arun.chandran@example.com",
+      "location": "Palakkad, Kerala",
+      "bio": "Digital marketing specialist with hands-on experience in Email Marketing, Content Marketing, Marketing Analytics, Market Research. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Customer research, organic growth, campaign planning and measurable results.",
+      "preferred_work_areas": "Marketing projects, client collaboration and marketing and campaign projects.",
+      "skills": [
+        "Email Marketing",
+        "Content Marketing",
+        "Marketing Analytics",
+        "Market Research",
+        "Brand Strategy",
+        "CRM"
+      ],
+      "education": [
+        {
+          "institution": "Blue Harbour Institute",
+          "degree": "B.Com",
+          "field_of_study": "Business Management",
+          "start_year": 2013,
+          "end_year": 2016
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "SEO Analyst",
+          "company_name": "Cedarwick Services",
+          "description": "Delivered marketing and campaign projects using Email Marketing, Content Marketing, Marketing Analytics, Market Research, Brand Strategy, CRM. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Zoya Siddiqui",
+      "email": "zoya.siddiqui@example.com",
+      "location": "Mumbai, Maharashtra",
+      "bio": "Digital marketing specialist with hands-on experience in SEO, SEM, Google Ads, Content Marketing. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Customer research, organic growth, campaign planning and measurable results.",
+      "preferred_work_areas": "Marketing projects, client collaboration and marketing and campaign projects.",
+      "skills": [
+        "SEO",
+        "SEM",
+        "Google Ads",
+        "Content Marketing",
+        "Marketing Analytics"
+      ],
+      "education": [
+        {
+          "institution": "Cochin Institute of Applied Technology",
+          "degree": "BBA",
+          "field_of_study": "Marketing",
+          "start_year": 2014,
+          "end_year": 2017
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Campaign Manager",
+          "company_name": "Nila Software Labs",
+          "description": "Delivered marketing and campaign projects using SEO, SEM, Google Ads, Content Marketing, Marketing Analytics. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2018-06-01",
+          "end_date": "2020-12-31"
+        },
+        {
+          "job_title": "Marketing Specialist",
+          "company_name": "Veridian Systems",
+          "description": "Supported marketing and campaign projects with SEO, SEM, Google Ads, focusing on reliable delivery, review and client communication.",
+          "start_date": "2020-06-01",
+          "end_date": "2022-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Manish Rao",
+      "email": "manish.rao@example.com",
+      "location": "Bengaluru, Karnataka",
+      "bio": "Digital marketing specialist with hands-on experience in Digital Marketing, SEM, Google Ads, Marketing Analytics. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Customer research, organic growth, campaign planning and measurable results.",
+      "preferred_work_areas": "Marketing projects, client collaboration and marketing and campaign projects.",
+      "skills": [
+        "Digital Marketing",
+        "SEM",
+        "Google Ads",
+        "Marketing Analytics",
+        "Market Research"
+      ],
+      "education": [
+        {
+          "institution": "Malabar School of Design",
+          "degree": "MBA",
+          "field_of_study": "Marketing",
+          "start_year": 2015,
+          "end_year": 2018
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Marketing Specialist",
+          "company_name": "Coral Pixel Studio",
+          "description": "Delivered marketing and campaign projects using Digital Marketing, SEM, Google Ads, Marketing Analytics, Market Research. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2019-06-01",
+          "end_date": "2021-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Devika Pillai",
+      "email": "devika.pillai@example.com",
+      "location": "Alappuzha, Kerala",
+      "bio": "Digital marketing specialist with hands-on experience in Social Media Marketing, Market Research, Brand Strategy, CRM. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Customer research, organic growth, campaign planning and measurable results.",
+      "preferred_work_areas": "Marketing projects, client collaboration and marketing and campaign projects.",
+      "skills": [
+        "Social Media Marketing",
+        "Market Research",
+        "Brand Strategy",
+        "CRM"
+      ],
+      "education": [
+        {
+          "institution": "Travancore Arts College",
+          "degree": "B.Com",
+          "field_of_study": "Business Management",
+          "start_year": 2016,
+          "end_year": 2019
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Digital Marketing Executive",
+          "company_name": "Monsoon Line Media",
+          "description": "Delivered marketing and campaign projects using Social Media Marketing, Market Research, Brand Strategy, CRM. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2020-06-01",
+          "end_date": "2022-12-31"
+        },
+        {
+          "job_title": "SEO Analyst",
+          "company_name": "Peakframe Analytics",
+          "description": "Supported marketing and campaign projects with Social Media Marketing, Market Research, Brand Strategy, focusing on reliable delivery, review and client communication.",
+          "start_date": "2022-06-01",
+          "end_date": "2024-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Pooja Reddy",
+      "email": "pooja.reddy@example.com",
+      "location": "Hyderabad, Telangana",
+      "bio": "Digital marketing specialist with hands-on experience in Digital Marketing, SEO, Content Marketing, Marketing Analytics. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Customer research, organic growth, campaign planning and measurable results.",
+      "preferred_work_areas": "Marketing projects, client collaboration and marketing and campaign projects.",
+      "skills": [
+        "Digital Marketing",
+        "SEO",
+        "Content Marketing",
+        "Marketing Analytics",
+        "Brand Strategy"
+      ],
+      "education": [
+        {
+          "institution": "Sahyadri Business School",
+          "degree": "BBA",
+          "field_of_study": "Marketing",
+          "start_year": 2017,
+          "end_year": 2020
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "SEO Analyst",
+          "company_name": "Quillon Design Works",
+          "description": "Delivered marketing and campaign projects using Digital Marketing, SEO, Content Marketing, Marketing Analytics, Brand Strategy. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2021-06-01",
+          "end_date": "2023-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Sandeep Kulkarni",
+      "email": "sandeep.kulkarni@example.com",
+      "location": "Pune, Maharashtra",
+      "bio": "Accounting and finance professional with hands-on experience in Taxation, GST, Tally, Excel. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accurate books, clear reporting, compliance and practical financial planning.",
+      "preferred_work_areas": "Accounting projects, client collaboration and accounting and reporting projects.",
+      "skills": [
+        "Taxation",
+        "GST",
+        "Tally",
+        "Excel",
+        "Inventory Accounting"
+      ],
+      "education": [
+        {
+          "institution": "Deccan Institute of Commerce",
+          "degree": "M.Com",
+          "field_of_study": "Finance",
+          "start_year": 2018,
+          "end_year": 2021
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Tax Associate",
+          "company_name": "Grove & Grid Marketing",
+          "description": "Delivered accounting and reporting projects using Taxation, GST, Tally, Excel, Inventory Accounting. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2022-06-01",
+          "end_date": "2024-12-31"
+        },
+        {
+          "job_title": "Financial Analyst",
+          "company_name": "Lotus Ledger Associates",
+          "description": "Supported accounting and reporting projects with Taxation, GST, Tally, focusing on reliable delivery, review and client communication.",
+          "start_date": "2024-06-01",
+          "end_date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Meera Krishnan",
+      "email": "meera.krishnan@example.com",
+      "location": "Kochi, Kerala",
+      "bio": "Accounting and finance professional with hands-on experience in Accounting, Bookkeeping, Tally, Excel. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accurate books, clear reporting, compliance and practical financial planning.",
+      "preferred_work_areas": "Accounting projects, client collaboration and accounting and reporting projects.",
+      "skills": [
+        "Accounting",
+        "Bookkeeping",
+        "Tally",
+        "Excel",
+        "Budgeting",
+        "Financial Analysis"
+      ],
+      "education": [
+        {
+          "institution": "Cauvery School of Communication",
+          "degree": "BBA",
+          "field_of_study": "Finance",
+          "start_year": 2019,
+          "end_year": 2022
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Financial Analyst",
+          "company_name": "Cinnamon Bay Retail",
+          "description": "Delivered accounting and reporting projects using Accounting, Bookkeeping, Tally, Excel, Budgeting, Financial Analysis. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2023-06-01",
+          "end_date": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Vishal Jain",
+      "email": "vishal.jain@example.com",
+      "location": "Jaipur, Rajasthan",
+      "bio": "Accounting and finance professional with hands-on experience in Taxation, GST, Financial Reporting, Excel. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accurate books, clear reporting, compliance and practical financial planning.",
+      "preferred_work_areas": "Accounting projects, client collaboration and accounting and reporting projects.",
+      "skills": [
+        "Taxation",
+        "GST",
+        "Financial Reporting",
+        "Excel",
+        "Budgeting"
+      ],
+      "education": [
+        {
+          "institution": "Western Ghats University",
+          "degree": "B.Com",
+          "field_of_study": "Commerce",
+          "start_year": 2011,
+          "end_year": 2014
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Accounts Assistant",
+          "company_name": "Moonlit Studio",
+          "description": "Delivered accounting and reporting projects using Taxation, GST, Financial Reporting, Excel, Budgeting. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2015-06-01",
+          "end_date": "2017-12-31"
+        },
+        {
+          "job_title": "Junior Accountant",
+          "company_name": "Cedarwick Services",
+          "description": "Supported accounting and reporting projects with Taxation, GST, Financial Reporting, focusing on reliable delivery, review and client communication.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Asha Thomas",
+      "email": "asha.thomas@example.com",
+      "location": "Thiruvananthapuram, Kerala",
+      "bio": "Accounting and finance professional with hands-on experience in Bookkeeping, Excel, Payroll, Accounts Payable. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accurate books, clear reporting, compliance and practical financial planning.",
+      "preferred_work_areas": "Accounting projects, client collaboration and accounting and reporting projects.",
+      "skills": [
+        "Bookkeeping",
+        "Excel",
+        "Payroll",
+        "Accounts Payable",
+        "QuickBooks"
+      ],
+      "education": [
+        {
+          "institution": "Kaveri Technical University",
+          "degree": "M.Com",
+          "field_of_study": "Finance",
+          "start_year": 2012,
+          "end_year": 2015
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Junior Accountant",
+          "company_name": "Indigo Sparrow Media",
+          "description": "Delivered accounting and reporting projects using Bookkeeping, Excel, Payroll, Accounts Payable, QuickBooks. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2016-06-01",
+          "end_date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Gokul Nambiar",
+      "email": "gokul.nambiar@example.com",
+      "location": "Kozhikode, Kerala",
+      "bio": "Accounting and finance professional with hands-on experience in Accounting, Financial Reporting, Auditing, Budgeting. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accurate books, clear reporting, compliance and practical financial planning.",
+      "preferred_work_areas": "Accounting projects, client collaboration and accounting and reporting projects.",
+      "skills": [
+        "Accounting",
+        "Financial Reporting",
+        "Auditing",
+        "Budgeting"
+      ],
+      "education": [
+        {
+          "institution": "Lotus Business Academy",
+          "degree": "BBA",
+          "field_of_study": "Finance",
+          "start_year": 2013,
+          "end_year": 2016
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Tax Associate",
+          "company_name": "Veridian Systems",
+          "description": "Delivered accounting and reporting projects using Accounting, Financial Reporting, Auditing, Budgeting. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2017-06-01",
+          "end_date": "2019-12-31"
+        },
+        {
+          "job_title": "Financial Analyst",
+          "company_name": "Coral Pixel Studio",
+          "description": "Supported accounting and reporting projects with Accounting, Financial Reporting, Auditing, focusing on reliable delivery, review and client communication.",
+          "start_date": "2019-06-01",
+          "end_date": "2021-12-31"
+        }
+      ]
+    },
+    {
+      "full_name": "Swathi Bhat",
+      "email": "swathi.bhat@example.com",
+      "location": "Mysuru, Karnataka",
+      "bio": "Accounting and finance professional with hands-on experience in Accounting, Bookkeeping, Financial Reporting, Accounts Receivable. Enjoys turning ideas into practical, well-documented results for clients.",
+      "interests": "Accurate books, clear reporting, compliance and practical financial planning.",
+      "preferred_work_areas": "Accounting projects, client collaboration and accounting and reporting projects.",
+      "skills": [
+        "Accounting",
+        "Bookkeeping",
+        "Financial Reporting",
+        "Accounts Receivable",
+        "Financial Analysis",
+        "QuickBooks"
+      ],
+      "education": [
+        {
+          "institution": "Blue Harbour Institute",
+          "degree": "B.Com",
+          "field_of_study": "Commerce",
+          "start_year": 2014,
+          "end_year": 2017
+        }
+      ],
+      "experience": [
+        {
+          "job_title": "Financial Analyst",
+          "company_name": "Harbourlight Foods",
+          "description": "Delivered accounting and reporting projects using Accounting, Bookkeeping, Financial Reporting, Accounts Receivable, Financial Analysis, QuickBooks. Worked with clients on planning, quality checks and clear documentation.",
+          "start_date": "2018-06-01",
+          "end_date": "2020-12-31"
+        }
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "full_name": "Naveen Kartha",
+      "email": "naveen.kartha@example.com",
+      "domain": "IT",
+      "location": "Kochi, Kerala",
+      "company_name": "Backwater Cloudworks",
+      "company_description": "A fictional technology company building web platforms and data products for growing businesses."
+    },
+    {
+      "full_name": "Ananya Bose",
+      "email": "ananya.bose@example.com",
+      "domain": "IT",
+      "location": "Kolkata, West Bengal",
+      "company_name": "Asterleaf Digital",
+      "company_description": "A fictional technology company building web platforms and data products for growing businesses."
+    },
+    {
+      "full_name": "Suresh Iyengar",
+      "email": "suresh.iyengar@example.com",
+      "domain": "IT",
+      "location": "Chennai, Tamil Nadu",
+      "company_name": "Palmline Apps",
+      "company_description": "A fictional technology company building web platforms and data products for growing businesses."
+    },
+    {
+      "full_name": "Reema Sen",
+      "email": "reema.sen@example.com",
+      "domain": "IT",
+      "location": "Hyderabad, Telangana",
+      "company_name": "Citrine Data Studio",
+      "company_description": "A fictional technology company building web platforms and data products for growing businesses."
+    },
+    {
+      "full_name": "Kavita Menon",
+      "email": "kavita.menon@example.com",
+      "domain": "Design",
+      "location": "Thiruvananthapuram, Kerala",
+      "company_name": "Mistvale Studio",
+      "company_description": "A fictional design studio creating brand identities, digital products and print campaigns."
+    },
+    {
+      "full_name": "Omar Qureshi",
+      "email": "omar.qureshi@example.com",
+      "domain": "Design",
+      "location": "Mumbai, Maharashtra",
+      "company_name": "Coraltype Media",
+      "company_description": "A fictional design studio creating brand identities, digital products and print campaigns."
+    },
+    {
+      "full_name": "Anupama Das",
+      "email": "anupama.das@example.com",
+      "domain": "Design",
+      "location": "Bengaluru, Karnataka",
+      "company_name": "Indigo Loom Design",
+      "company_description": "A fictional design studio creating brand identities, digital products and print campaigns."
+    },
+    {
+      "full_name": "Thomas Varghese",
+      "email": "thomas.varghese@example.com",
+      "domain": "Writing",
+      "location": "Kottayam, Kerala",
+      "company_name": "Lanternfish Press",
+      "company_description": "A fictional publishing and content studio producing articles, guides and brand stories."
+    },
+    {
+      "full_name": "Rukmini Rao",
+      "email": "rukmini.rao@example.com",
+      "domain": "Writing",
+      "location": "Hyderabad, Telangana",
+      "company_name": "Peppercorn Content",
+      "company_description": "A fictional publishing and content studio producing articles, guides and brand stories."
+    },
+    {
+      "full_name": "Shalini Gupta",
+      "email": "shalini.gupta@example.com",
+      "domain": "Marketing",
+      "location": "Delhi",
+      "company_name": "Copper Kite Communications",
+      "company_description": "A fictional marketing agency helping consumer and B2B brands plan campaigns and growth."
+    },
+    {
+      "full_name": "Deepak Namboodiri",
+      "email": "deepak.namboodiri@example.com",
+      "domain": "Marketing",
+      "location": "Kozhikode, Kerala",
+      "company_name": "Orchid Compass Marketing",
+      "company_description": "A fictional marketing agency helping consumer and B2B brands plan campaigns and growth."
+    },
+    {
+      "full_name": "Kiran Shetty",
+      "email": "kiran.shetty@example.com",
+      "domain": "Marketing",
+      "location": "Bengaluru, Karnataka",
+      "company_name": "Mango Grove Retail",
+      "company_description": "A fictional marketing agency helping consumer and B2B brands plan campaigns and growth."
+    },
+    {
+      "full_name": "Lakshmi Narayanan",
+      "email": "lakshmi.narayanan@example.com",
+      "domain": "Accounting",
+      "location": "Kochi, Kerala",
+      "company_name": "Tern & Tide Advisory",
+      "company_description": "A fictional accounting and advisory firm supporting small businesses with compliance and reporting."
+    },
+    {
+      "full_name": "Harshad Patel",
+      "email": "harshad.patel@example.com",
+      "domain": "Accounting",
+      "location": "Ahmedabad, Gujarat",
+      "company_name": "Cedar Ledger Services",
+      "company_description": "A fictional accounting and advisory firm supporting small businesses with compliance and reporting."
+    },
+    {
+      "full_name": "Sunita Kulkarni",
+      "email": "sunita.kulkarni@example.com",
+      "domain": "Accounting",
+      "location": "Pune, Maharashtra",
+      "company_name": "Brassleaf Consulting",
+      "company_description": "A fictional accounting and advisory firm supporting small businesses with compliance and reporting."
+    }
+  ],
+  "projects": [
+    {
+      "client": "naveen.kartha@example.com",
+      "title": "Customer Portal Rebuild",
+      "description": "Build a responsive customer portal with Python, Flask and a MySQL database, including secure login and REST APIs for account management.",
+      "status": "open",
+      "skills": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "REST APIs"
+      ],
+      "applications": [
+        {
+          "freelancer": "arjun.nair@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "vivek.deshpande@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "anjali.varma@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "ananya.bose@example.com",
+      "title": "Analytics Dashboard for SaaS Metrics",
+      "description": "Create an interactive analytics dashboard using React, JavaScript and Python Pandas to visualise subscription metrics and usage trends.",
+      "status": "open",
+      "skills": [
+        "React",
+        "JavaScript",
+        "Python",
+        "Pandas"
+      ],
+      "applications": [
+        {
+          "freelancer": "sneha.pillai@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "arjun.nair@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "suresh.iyengar@example.com",
+      "title": "Inventory API Modernisation",
+      "description": "Modernise an inventory service with Django REST APIs, PostgreSQL and Docker for reliable deployment.",
+      "status": "closed",
+      "skills": [
+        "Django",
+        "REST APIs",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "applications": [
+        {
+          "freelancer": "rahul.menon@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "neha.kapoor@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "reema.sen@example.com",
+      "title": "Cloud Migration for a Small Retailer",
+      "description": "Plan and execute an AWS cloud migration for a retail web application, improve Linux server configuration and set up Git-based deployment.",
+      "status": "open",
+      "skills": [
+        "AWS",
+        "Linux",
+        "Docker",
+        "Git"
+      ],
+      "applications": [
+        {
+          "freelancer": "divya.krishnan@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "meenakshi.warrier@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "rahul.menon@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "naveen.kartha@example.com",
+      "title": "Java Billing Service Upgrade",
+      "description": "Upgrade a Java billing service using Spring Boot, SQL and REST APIs, adding automated tests and cleaner database queries.",
+      "status": "open",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "REST APIs"
+      ],
+      "applications": [
+        {
+          "freelancer": "karthik.subramanian@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "aditya.bose@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "rhea.dsouza@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "ananya.bose@example.com",
+      "title": "Data Cleaning Pipeline",
+      "description": "Build a Python data analysis pipeline with Pandas to clean sales exports, detect duplicates and generate weekly summary reports.",
+      "status": "closed",
+      "skills": [
+        "Python",
+        "Pandas",
+        "Data Analysis",
+        "SQL"
+      ],
+      "applications": [
+        {
+          "freelancer": "ayesha.rahman@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "sneha.pillai@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "tanvi.mehta@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "suresh.iyengar@example.com",
+      "title": "Frontend Refresh for Travel Site",
+      "description": "Refresh a travel booking website with semantic HTML, modern CSS and vanilla JavaScript for faster mobile performance.",
+      "status": "open",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "applications": [
+        {
+          "freelancer": "vivek.deshpande@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "aditya.bose@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "priya.ramachandran@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "reema.sen@example.com",
+      "title": "Node.js Booking Backend",
+      "description": "Develop a Node.js backend for an appointment booking product with JavaScript, REST APIs and PostgreSQL storage.",
+      "status": "open",
+      "skills": [
+        "Node.js",
+        "JavaScript",
+        "REST APIs",
+        "PostgreSQL"
+      ],
+      "applications": [
+        {
+          "freelancer": "neha.kapoor@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "rahul.menon@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "gokul.nambiar@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "naveen.kartha@example.com",
+      "title": "WordPress to Flask Migration",
+      "description": "Migrate a small business website from a legacy CMS to a Flask application backed by MySQL, with clean templates and SEO-friendly URLs.",
+      "status": "closed",
+      "skills": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "HTML"
+      ],
+      "applications": [
+        {
+          "freelancer": "sohail.khan@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "vivek.deshpande@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "kavya.suresh@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "ananya.bose@example.com",
+      "title": "DevOps Starter for a Startup",
+      "description": "Set up Git workflows, Docker containers and Linux hosting for a startup team, with basic monitoring and deployment scripts.",
+      "status": "open",
+      "skills": [
+        "Git",
+        "Docker",
+        "Linux",
+        "AWS"
+      ],
+      "applications": [
+        {
+          "freelancer": "ritu.sharma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "meenakshi.warrier@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "nikhil.varma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "rahul.menon@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "suresh.iyengar@example.com",
+      "title": "School Results Portal",
+      "description": "Build a school results portal with Java, Spring Boot, SQL and a simple HTML frontend for teachers and parents.",
+      "status": "open",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "HTML"
+      ],
+      "applications": [
+        {
+          "freelancer": "aditya.bose@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "ayesha.rahman@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "shreya.ghosh@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "reema.sen@example.com",
+      "title": "Market Data Explorer",
+      "description": "Create a Python tool with Pandas and Data Analysis reports that explores market data and exports charts for the strategy team.",
+      "status": "closed",
+      "skills": [
+        "Python",
+        "Pandas",
+        "Data Analysis"
+      ],
+      "applications": [
+        {
+          "freelancer": "meenakshi.warrier@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "sneha.pillai@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "zoya.siddiqui@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "kavita.menon@example.com",
+      "title": "Mobile Banking App UI",
+      "description": "Design a clean mobile banking app interface with UI Design, Figma prototypes and accessible navigation for first-time users.",
+      "status": "open",
+      "skills": [
+        "UI Design",
+        "Figma",
+        "Prototyping",
+        "Accessibility"
+      ],
+      "applications": [
+        {
+          "freelancer": "anjali.varma@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "swathi.bhat@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "ayesha.rahman@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "omar.qureshi@example.com",
+      "title": "Coffee Brand Identity",
+      "description": "Create a warm brand identity for a specialty coffee roaster, including Logo Design, Typography and a Brand Identity style guide.",
+      "status": "closed",
+      "skills": [
+        "Brand Identity",
+        "Logo Design",
+        "Typography"
+      ],
+      "applications": [
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "anupama.das@example.com",
+      "title": "Travel App UX Research",
+      "description": "Conduct UX Research interviews and usability tests for a travel planning app, then deliver Wireframing recommendations.",
+      "status": "open",
+      "skills": [
+        "UX Research",
+        "Wireframing",
+        "Prototyping"
+      ],
+      "applications": [
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "joel.mathew@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "devika.pillai@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "kavita.menon@example.com",
+      "title": "E-commerce Design System",
+      "description": "Build a reusable Design Systems library with UI Design components, Figma libraries and Accessibility notes for an e-commerce team.",
+      "status": "open",
+      "skills": [
+        "Design Systems",
+        "UI Design",
+        "Figma",
+        "Accessibility"
+      ],
+      "applications": [
+        {
+          "freelancer": "priya.ramachandran@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "joel.mathew@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "karthik.subramanian@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "anjali.varma@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "omar.qureshi@example.com",
+      "title": "Festival Poster Series",
+      "description": "Design a series of vibrant festival posters using Adobe Photoshop and Adobe Illustrator with bold Typography.",
+      "status": "open",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Typography"
+      ],
+      "applications": [
+        {
+          "freelancer": "haritha.balan@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "tanvi.mehta@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "anupama.das@example.com",
+      "title": "Restaurant Menu Redesign",
+      "description": "Redesign a restaurant menu with Typography, Logo Design and print-ready Adobe Illustrator files.",
+      "status": "open",
+      "skills": [
+        "Typography",
+        "Logo Design",
+        "Adobe Illustrator"
+      ],
+      "applications": [
+        {
+          "freelancer": "tanvi.mehta@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "rahul.menon@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "kavita.menon@example.com",
+      "title": "SaaS Landing Page Prototype",
+      "description": "Create a high-conversion SaaS landing page prototype in Figma with Wireframing, UI Design and clear Prototyping flows.",
+      "status": "closed",
+      "skills": [
+        "Figma",
+        "Wireframing",
+        "UI Design",
+        "Prototyping"
+      ],
+      "applications": [
+        {
+          "freelancer": "joel.mathew@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "sneha.pillai@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "sandeep.kulkarni@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "omar.qureshi@example.com",
+      "title": "Animated Social Campaign",
+      "description": "Produce short Motion Graphics for a social media campaign using After Effects and Canva templates.",
+      "status": "open",
+      "skills": [
+        "Motion Graphics",
+        "After Effects",
+        "Canva"
+      ],
+      "applications": [
+        {
+          "freelancer": "rhea.dsouza@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "anjali.varma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "zoya.siddiqui@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "anupama.das@example.com",
+      "title": "Healthcare Portal UX",
+      "description": "Improve a patient portal through UX Research, Wireframing and accessible UI Design.",
+      "status": "open",
+      "skills": [
+        "UX Research",
+        "Wireframing",
+        "UI Design",
+        "Accessibility"
+      ],
+      "applications": [
+        {
+          "freelancer": "anjali.varma@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "asha.thomas@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "kavita.menon@example.com",
+      "title": "Startup Pitch Deck Design",
+      "description": "Design a polished startup pitch deck with Typography, Brand Identity and custom infographics in Figma.",
+      "status": "open",
+      "skills": [
+        "Typography",
+        "Brand Identity",
+        "Figma"
+      ],
+      "applications": [
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "priya.ramachandran@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "gokul.nambiar@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "tanvi.mehta@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "omar.qureshi@example.com",
+      "title": "Local Craft Brand Refresh",
+      "description": "Refresh a local craft brand with Logo Design, Adobe Illustrator artwork and a small Brand Identity guide.",
+      "status": "closed",
+      "skills": [
+        "Logo Design",
+        "Adobe Illustrator",
+        "Brand Identity"
+      ],
+      "applications": [
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "manish.rao@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "anupama.das@example.com",
+      "title": "Community App Visual Language",
+      "description": "Create a friendly visual language and Design Systems starter for a community app, including Typography and Accessibility rules.",
+      "status": "open",
+      "skills": [
+        "Design Systems",
+        "Typography",
+        "Accessibility"
+      ],
+      "applications": [
+        {
+          "freelancer": "priya.ramachandran@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "anjali.varma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "nikhil.varma@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "thomas.varghese@example.com",
+      "title": "SaaS Blog Content Package",
+      "description": "Write twelve SEO Writing articles and Blog Writing posts about productivity software, with Editing and Proofreading before publication.",
+      "status": "closed",
+      "skills": [
+        "SEO Writing",
+        "Blog Writing",
+        "Editing",
+        "Proofreading"
+      ],
+      "applications": [
+        {
+          "freelancer": "nandini.iyer@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "imran.sheikh@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "rahul.menon@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "rukmini.rao@example.com",
+      "title": "Developer Documentation Refresh",
+      "description": "Rewrite API guides using clear Technical Writing and Editing, including code samples and a consistent documentation structure.",
+      "status": "open",
+      "skills": [
+        "Technical Writing",
+        "Editing",
+        "Content Strategy"
+      ],
+      "applications": [
+        {
+          "freelancer": "fathima.rasheed@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "sneha.pillai@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "thomas.varghese@example.com",
+      "title": "Nonprofit Grant Proposal",
+      "description": "Research community literacy programmes and draft a compelling Grant Writing proposal with clear Storytelling.",
+      "status": "open",
+      "skills": [
+        "Grant Writing",
+        "Research",
+        "Storytelling"
+      ],
+      "applications": [
+        {
+          "freelancer": "siddharth.joshi@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "vivek.deshpande@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "rukmini.rao@example.com",
+      "title": "D2C Brand Website Copy",
+      "description": "Write landing page Copywriting and Content Writing for a direct-to-consumer brand, aligned with a practical Content Strategy.",
+      "status": "open",
+      "skills": [
+        "Copywriting",
+        "Content Writing",
+        "Content Strategy"
+      ],
+      "applications": [
+        {
+          "freelancer": "lakshmi.prasad@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "fathima.rasheed@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "kavya.suresh@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "thomas.varghese@example.com",
+      "title": "Podcast Script Series",
+      "description": "Write Scriptwriting for a six-episode business podcast, with Research notes and Editing for clear spoken flow.",
+      "status": "closed",
+      "skills": [
+        "Scriptwriting",
+        "Research",
+        "Editing"
+      ],
+      "applications": [
+        {
+          "freelancer": "imran.sheikh@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "rukmini.rao@example.com",
+      "title": "Email Newsletter Overhaul",
+      "description": "Revamp a weekly newsletter through Content Strategy, Copywriting and Proofreading to improve readability.",
+      "status": "open",
+      "skills": [
+        "Content Strategy",
+        "Copywriting",
+        "Proofreading"
+      ],
+      "applications": [
+        {
+          "freelancer": "kavya.suresh@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "fathima.rasheed@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "karthik.subramanian@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "thomas.varghese@example.com",
+      "title": "Technical Whitepaper",
+      "description": "Produce a technical whitepaper requiring Technical Writing, Research and Editing for a cloud security audience.",
+      "status": "open",
+      "skills": [
+        "Technical Writing",
+        "Research",
+        "Editing"
+      ],
+      "applications": [
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "fathima.rasheed@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "nikhil.varma@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "sohail.khan@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "rukmini.rao@example.com",
+      "title": "Local Food Blog Series",
+      "description": "Create a series of Blog Writing posts about Kerala cuisine, with SEO Writing and Proofreading.",
+      "status": "open",
+      "skills": [
+        "Blog Writing",
+        "SEO Writing",
+        "Proofreading"
+      ],
+      "applications": [
+        {
+          "freelancer": "nandini.iyer@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "imran.sheikh@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "ritu.sharma@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "thomas.varghese@example.com",
+      "title": "Brand Story and Manifesto",
+      "description": "Craft a brand story using Storytelling and Copywriting for a sustainable clothing label.",
+      "status": "open",
+      "skills": [
+        "Storytelling",
+        "Copywriting"
+      ],
+      "applications": [
+        {
+          "freelancer": "fathima.rasheed@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "swathi.bhat@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "rukmini.rao@example.com",
+      "title": "Course Handbook Editing",
+      "description": "Edit and Proofread a training course handbook, improving structure and applying AP Style consistency.",
+      "status": "closed",
+      "skills": [
+        "Editing",
+        "Proofreading",
+        "AP Style"
+      ],
+      "applications": [
+        {
+          "freelancer": "siddharth.joshi@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "kavya.suresh@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "aditya.bose@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "nandini.iyer@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "thomas.varghese@example.com",
+      "title": "Product Launch Press Kit",
+      "description": "Draft a product launch press kit with Copywriting, Content Strategy and crisp Storytelling for media outreach.",
+      "status": "open",
+      "skills": [
+        "Copywriting",
+        "Content Strategy",
+        "Storytelling"
+      ],
+      "applications": [
+        {
+          "freelancer": "lakshmi.prasad@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "kavya.suresh@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "ayesha.rahman@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "rukmini.rao@example.com",
+      "title": "Website Content Audit",
+      "description": "Audit a company website and recommend improvements using SEO Writing, Content Strategy and Research.",
+      "status": "open",
+      "skills": [
+        "SEO Writing",
+        "Content Strategy",
+        "Research"
+      ],
+      "applications": [
+        {
+          "freelancer": "imran.sheikh@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "haritha.balan@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "shalini.gupta@example.com",
+      "title": "Local Search Growth Campaign",
+      "description": "Improve local search visibility using SEO, Google Ads and Market Research for a chain of bookshops.",
+      "status": "open",
+      "skills": [
+        "SEO",
+        "Google Ads",
+        "Market Research"
+      ],
+      "applications": [
+        {
+          "freelancer": "nikhil.varma@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "manish.rao@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "kavya.suresh@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "deepak.namboodiri@example.com",
+      "title": "Social Media Launch Plan",
+      "description": "Launch a new consumer brand with Social Media Marketing, Campaign Management and Content Marketing.",
+      "status": "open",
+      "skills": [
+        "Social Media Marketing",
+        "Campaign Management",
+        "Content Marketing"
+      ],
+      "applications": [
+        {
+          "freelancer": "shreya.ghosh@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "nikhil.varma@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "neha.kapoor@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "kiran.shetty@example.com",
+      "title": "Email Retention Programme",
+      "description": "Design an Email Marketing and CRM programme to improve repeat purchases for an online store.",
+      "status": "closed",
+      "skills": [
+        "Email Marketing",
+        "CRM",
+        "Content Marketing"
+      ],
+      "applications": [
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "shreya.ghosh@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "sandeep.kulkarni@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "shalini.gupta@example.com",
+      "title": "Lead Generation with SEM",
+      "description": "Run a lead generation campaign with SEM, Google Ads and Marketing Analytics for a B2B service.",
+      "status": "open",
+      "skills": [
+        "SEM",
+        "Google Ads",
+        "Marketing Analytics"
+      ],
+      "applications": [
+        {
+          "freelancer": "zoya.siddiqui@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "tanvi.mehta@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "nikhil.varma@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "deepak.namboodiri@example.com",
+      "title": "Marketing Analytics Review",
+      "description": "Review campaign performance using Marketing Analytics and Market Research, and present a clear Digital Marketing roadmap.",
+      "status": "open",
+      "skills": [
+        "Marketing Analytics",
+        "Market Research",
+        "Digital Marketing"
+      ],
+      "applications": [
+        {
+          "freelancer": "manish.rao@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "kiran.shetty@example.com",
+      "title": "Brand Strategy for Cafe Chain",
+      "description": "Develop Brand Strategy and Social Media Marketing for a growing cafe chain entering new cities.",
+      "status": "closed",
+      "skills": [
+        "Brand Strategy",
+        "Social Media Marketing"
+      ],
+      "applications": [
+        {
+          "freelancer": "devika.pillai@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "shalini.gupta@example.com",
+      "title": "Content Marketing Engine",
+      "description": "Build a Content Marketing and SEO plan for a fintech blog, measured through Marketing Analytics.",
+      "status": "open",
+      "skills": [
+        "Content Marketing",
+        "SEO",
+        "Marketing Analytics"
+      ],
+      "applications": [
+        {
+          "freelancer": "pooja.reddy@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "vishal.jain@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "deepak.namboodiri@example.com",
+      "title": "Festive Campaign Management",
+      "description": "Plan and run a festive Campaign Management project with Social Media Marketing and Email Marketing.",
+      "status": "closed",
+      "skills": [
+        "Campaign Management",
+        "Social Media Marketing",
+        "Email Marketing"
+      ],
+      "applications": [
+        {
+          "freelancer": "nikhil.varma@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "shreya.ghosh@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "meenakshi.warrier@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "kiran.shetty@example.com",
+      "title": "B2B Digital Marketing Audit",
+      "description": "Audit a B2B company's Digital Marketing across SEO, SEM and CRM, then recommend improvements.",
+      "status": "open",
+      "skills": [
+        "Digital Marketing",
+        "SEO",
+        "SEM",
+        "CRM"
+      ],
+      "applications": [
+        {
+          "freelancer": "shreya.ghosh@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "manish.rao@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "rahul.menon@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "shalini.gupta@example.com",
+      "title": "Market Entry Research",
+      "description": "Research demand for a new product using Market Research and Marketing Analytics, ending with a Brand Strategy summary.",
+      "status": "open",
+      "skills": [
+        "Market Research",
+        "Marketing Analytics",
+        "Brand Strategy"
+      ],
+      "applications": [
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "devika.pillai@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "sneha.pillai@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "manish.rao@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "deepak.namboodiri@example.com",
+      "title": "Online Store SEO Sprint",
+      "description": "Improve product page rankings through SEO, Content Marketing and Marketing Analytics.",
+      "status": "open",
+      "skills": [
+        "SEO",
+        "Content Marketing",
+        "Marketing Analytics"
+      ],
+      "applications": [
+        {
+          "freelancer": "zoya.siddiqui@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "vivek.deshpande@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "kiran.shetty@example.com",
+      "title": "Paid Ads Optimisation",
+      "description": "Optimise paid campaigns with Google Ads, SEM and Marketing Analytics for a travel company.",
+      "status": "closed",
+      "skills": [
+        "Google Ads",
+        "SEM",
+        "Marketing Analytics"
+      ],
+      "applications": [
+        {
+          "freelancer": "manish.rao@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "arun.chandran@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "asha.thomas@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "lakshmi.narayanan@example.com",
+      "title": "GST Returns and Reconciliation",
+      "description": "Prepare monthly GST returns, reconcile sales and purchase records, and support Taxation filings using Excel.",
+      "status": "open",
+      "skills": [
+        "GST",
+        "Taxation",
+        "Excel"
+      ],
+      "applications": [
+        {
+          "freelancer": "sandeep.kulkarni@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "asha.thomas@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "ankit.verma@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "joel.mathew@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "harshad.patel@example.com",
+      "title": "Small Retail Bookkeeping Cleanup",
+      "description": "Clean up a year of Bookkeeping entries, reconcile bank statements and maintain accurate Accounting records in Tally.",
+      "status": "closed",
+      "skills": [
+        "Bookkeeping",
+        "Accounting",
+        "Tally"
+      ],
+      "applications": [
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "swathi.bhat@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "divya.krishnan@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "sunita.kulkarni@example.com",
+      "title": "Financial Reporting Pack",
+      "description": "Prepare monthly Financial Reporting packs with Budgeting and variance notes for a growing services company.",
+      "status": "open",
+      "skills": [
+        "Financial Reporting",
+        "Budgeting",
+        "Excel"
+      ],
+      "applications": [
+        {
+          "freelancer": "vishal.jain@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "gokul.nambiar@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "ishaan.chatterjee@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "lakshmi.narayanan@example.com",
+      "title": "Payroll Process Setup",
+      "description": "Set up a reliable Payroll process and document Accounts Payable workflows for a small team.",
+      "status": "closed",
+      "skills": [
+        "Payroll",
+        "Accounts Payable",
+        "Excel"
+      ],
+      "applications": [
+        {
+          "freelancer": "asha.thomas@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "manish.rao@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "sandeep.kulkarni@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "harshad.patel@example.com",
+      "title": "Statutory Audit Support",
+      "description": "Support a statutory Auditing engagement with schedules, Financial Reporting checks and clear documentation.",
+      "status": "open",
+      "skills": [
+        "Auditing",
+        "Financial Reporting",
+        "Accounting"
+      ],
+      "applications": [
+        {
+          "freelancer": "gokul.nambiar@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "swathi.bhat@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "pooja.reddy@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "sunita.kulkarni@example.com",
+      "title": "Accounts Receivable Review",
+      "description": "Review Accounts Receivable ageing, improve collections reporting and update Bookkeeping records in QuickBooks.",
+      "status": "open",
+      "skills": [
+        "Accounts Receivable",
+        "Bookkeeping",
+        "QuickBooks"
+      ],
+      "applications": [
+        {
+          "freelancer": "swathi.bhat@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "asha.thomas@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "shreya.ghosh@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "lakshmi.narayanan@example.com",
+      "title": "Inventory Accounting Cleanup",
+      "description": "Reconcile Inventory Accounting records with warehouse counts and correct stock entries using Tally and Excel.",
+      "status": "open",
+      "skills": [
+        "Inventory Accounting",
+        "Tally",
+        "Excel"
+      ],
+      "applications": [
+        {
+          "freelancer": "sandeep.kulkarni@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "vivek.deshpande@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "sohail.khan@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "harshad.patel@example.com",
+      "title": "Startup Budget Model",
+      "description": "Build a yearly Budgeting model and Financial Analysis dashboard in Excel for a new startup.",
+      "status": "open",
+      "skills": [
+        "Budgeting",
+        "Financial Analysis",
+        "Excel"
+      ],
+      "applications": [
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "vishal.jain@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "arjun.nair@example.com",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "client": "sunita.kulkarni@example.com",
+      "title": "Tax Planning for Freelancers",
+      "description": "Prepare a Taxation guide and GST checklist for freelance professionals using Excel.",
+      "status": "closed",
+      "skills": [
+        "Taxation",
+        "GST",
+        "Excel"
+      ],
+      "applications": [
+        {
+          "freelancer": "vishal.jain@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "asha.thomas@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "farhan.ali@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "lakshmi.narayanan@example.com",
+      "title": "QuickBooks Migration",
+      "description": "Migrate small business accounts to QuickBooks, clean historical Bookkeeping and verify Accounts Payable balances.",
+      "status": "open",
+      "skills": [
+        "QuickBooks",
+        "Bookkeeping",
+        "Accounts Payable"
+      ],
+      "applications": [
+        {
+          "freelancer": "asha.thomas@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "swathi.bhat@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "joel.mathew@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "harshad.patel@example.com",
+      "title": "Nonprofit Fund Accounting",
+      "description": "Set up Accounting and Financial Reporting practices for a nonprofit, including Budgeting templates in Excel.",
+      "status": "closed",
+      "skills": [
+        "Accounting",
+        "Financial Reporting",
+        "Budgeting"
+      ],
+      "applications": [
+        {
+          "freelancer": "gokul.nambiar@example.com",
+          "status": "accepted"
+        },
+        {
+          "freelancer": "meera.krishnan@example.com",
+          "status": "rejected"
+        },
+        {
+          "freelancer": "meenakshi.warrier@example.com",
+          "status": "rejected"
+        }
+      ]
+    },
+    {
+      "client": "sunita.kulkarni@example.com",
+      "title": "Management Accounts Review",
+      "description": "Review management accounts and deliver Financial Analysis reports with Financial Reporting commentary for a manufacturer.",
+      "status": "open",
+      "skills": [
+        "Financial Analysis",
+        "Financial Reporting",
+        "Accounting"
+      ],
+      "applications": [
+        {
+          "freelancer": "swathi.bhat@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "gokul.nambiar@example.com",
+          "status": "pending"
+        },
+        {
+          "freelancer": "priya.ramachandran@example.com",
+          "status": "pending"
+        }
+      ]
+    }
+  ]
+}

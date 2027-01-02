@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Admin Dashboard</h1>
+        <p class="text-muted mb-0">Manage marketplace records and view analytics.</p>
+    </div>
+    <a class="btn btn-primary" href="{{ url_for('admin.analytics') }}">Open analytics</a>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <div class="text-muted small text-uppercase">Users</div>
+                <div class="display-6">{{ counts.users }}</div>
+                <a class="small" href="{{ url_for('admin.users') }}">Manage users</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <div class="text-muted small text-uppercase">Projects</div>
+                <div class="display-6">{{ counts.projects }}</div>
+                <a class="small" href="{{ url_for('admin.projects') }}">Manage projects</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <div class="text-muted small text-uppercase">Skills</div>
+                <div class="display-6">{{ counts.skills }}</div>
+                <a class="small" href="{{ url_for('admin.skills') }}">Manage skills</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-6 col-lg-3">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <div class="text-muted small text-uppercase">Applications</div>
+                <div class="display-6">{{ counts.applications }}</div>
+                <a class="small" href="{{ url_for('admin.analytics') }}">View analytics</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="h5">Users</h2>
+                <p class="text-muted">Review accounts, update roles and remove users.</p>
+                <a class="btn btn-sm btn-outline-primary" href="{{ url_for('admin.users') }}">Users</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="h5">Projects</h2>
+                <p class="text-muted">Edit, close, reopen or delete posted projects.</p>
+                <a class="btn btn-sm btn-outline-primary" href="{{ url_for('admin.projects') }}">Projects</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h2 class="h5">Skills</h2>
+                <p class="text-muted">Maintain the skill list used by projects and profiles.</p>
+                <a class="btn btn-sm btn-outline-primary" href="{{ url_for('admin.skills') }}">Skills</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

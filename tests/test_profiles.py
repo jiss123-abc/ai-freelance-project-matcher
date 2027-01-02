@@ -41,7 +41,8 @@ def test_freelancer_can_update_profile_and_skills(
         "/profile",
         data={
             "csrf_token": csrf_token(client, "/profile"),
-            "phone": "555-0100",
+            "phone_country": "+91",
+            "phone": "9876543210",
             "location": "Remote",
             "bio": "Backend developer",
             "interests": "APIs and data",
@@ -50,6 +51,7 @@ def test_freelancer_can_update_profile_and_skills(
         },
     )
     assert response.status_code == 302
+    assert response.headers["Location"] == "/"
 
     with app.app_context():
         profile = db.session.scalar(
@@ -58,7 +60,7 @@ def test_freelancer_can_update_profile_and_skills(
             )
         )
         assert profile is not None
-        assert profile.phone == "555-0100"
+        assert profile.phone == "+919876543210"
         assert profile.location == "Remote"
         assert profile.bio == "Backend developer"
         assert profile.interests == "APIs and data"
@@ -148,12 +150,14 @@ def test_freelancer_education_and_experience_crud(
             "description": "Led projects",
             "start_date": "2022-01-01",
             "end_date": "",
+            "currently_working": "y",
         },
     )
     assert response.status_code == 302
     with app.app_context():
         experience = db.session.get(Experience, experience_id)
         assert experience.job_title == "Senior Developer"
+        assert experience.end_date is None
 
     response = client.post(
         f"/profile/experience/{experience_id}/delete",
@@ -366,11 +370,13 @@ def test_client_can_update_company_profile(
             "csrf_token": csrf_token(client, "/company"),
             "company_name": "Acme Ltd",
             "company_description": "We build things",
-            "phone": "555-0200",
+            "phone_country": "+91",
+            "phone": "9876543210",
             "location": "London",
         },
     )
     assert response.status_code == 302
+    assert response.headers["Location"] == "/"
 
     with app.app_context():
         profile = db.session.scalar(
@@ -380,7 +386,7 @@ def test_client_can_update_company_profile(
         )
         assert profile.company_name == "Acme Ltd"
         assert profile.company_description == "We build things"
-        assert profile.phone == "555-0200"
+        assert profile.phone == "+919876543210"
         assert profile.location == "London"
 
 

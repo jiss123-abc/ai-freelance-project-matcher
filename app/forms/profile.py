@@ -2,6 +2,7 @@ from datetime import date
 
 from flask_wtf import FlaskForm
 from wtforms import (
+    BooleanField,
     DateField,
     HiddenField,
     IntegerField,
@@ -23,6 +24,11 @@ from ..education_years import (
     FIRST_EDUCATION_YEAR,
     validate_education_years,
 )
+from ..phone import (
+    DEFAULT_PHONE_COUNTRY,
+    PHONE_COUNTRY_CHOICES,
+    validate_and_format_phone,
+)
 from ..suggestions import (
     field_is_mapped,
     get_degree_fields,
@@ -38,8 +44,35 @@ def education_year_range(today=None):
     )
 
 
-class FreelancerProfileForm(FlaskForm):
+class PhoneFormMixin:
+    phone_country = SelectField(
+        "Country code",
+        choices=PHONE_COUNTRY_CHOICES,
+        default=DEFAULT_PHONE_COUNTRY,
+    )
     phone = StringField("Phone", validators=[Optional(), Length(max=30)])
+
+    def validate_phone_fields(self):
+        self.formatted_phone = None
+        if self.phone_country.errors:
+            return False
+        canonical, _national, error = validate_and_format_phone(
+            self.phone_country.data, self.phone.data
+        )
+        if error:
+            if error not in self.phone.errors:
+                self.phone.errors.append(error)
+            return False
+        self.formatted_phone = canonical
+        return True
+
+    def validate(self, extra_validators=None):
+        valid = super().validate(extra_validators=extra_validators)
+        phone_valid = self.validate_phone_fields()
+        return valid and phone_valid and not self.errors
+
+
+class FreelancerProfileForm(PhoneFormMixin, FlaskForm):
     location = StringField(
         "Location", validators=[Optional(), Length(max=150)]
     )
@@ -51,21 +84,20 @@ class FreelancerProfileForm(FlaskForm):
     skills = SelectMultipleField(
         "Skills", coerce=int, validators=[Optional()]
     )
-    submit = SubmitField("Save profile")
+    submit = SubmitField("Save changes")
 
 
-class ClientProfileForm(FlaskForm):
+class ClientProfileForm(PhoneFormMixin, FlaskForm):
     company_name = StringField(
         "Company name", validators=[DataRequired(), Length(max=150)]
     )
     company_description = TextAreaField(
         "Company description", validators=[Optional()]
     )
-    phone = StringField("Phone", validators=[Optional(), Length(max=30)])
     location = StringField(
         "Location", validators=[Optional(), Length(max=150)]
     )
-    submit = SubmitField("Save company profile")
+    submit = SubmitField("Save changes")
 
 
 class EducationForm(FlaskForm):
@@ -164,4 +196,57 @@ class ExperienceForm(FlaskForm):
     description = TextAreaField("Description", validators=[Optional()])
     start_date = DateField("Start date", validators=[Optional()])
     end_date = DateField("End date", validators=[Optional()])
+    currently_working = BooleanField("I currently work here")
     submit = SubmitField("Save experience")
+
+    def validate(self, extra_validators=None):
+        if self.currently_working.data:
+            # Ignore any posted end date, even an invalid one, while the
+            # freelancer is currently working here.
+            self.end_date.data = None
+            self.end_date.process_errors = []
+            self.end_date.errors = []
+
+        valid = super().validate(extra_validators=extra_validators)
+        today = date.today()
+
+        def add_error(field, message):
+            nonlocal valid
+            if message not in field.errors:
+                field.errors.append(message)
+            valid = False
+
+        start = self.start_date.data
+        if start is None:
+            if not self.start_date.errors:
+                add_error(
+                    self.start_date, "Start date is required."
+                )
+        elif start > today:
+            add_error(
+                self.start_date,
+                "Start date cannot be later than today.",
+            )
+
+        if not self.currently_working.data:
+            end = self.end_date.data
+            if end is None:
+                if not self.end_date.errors:
+                    add_error(
+                        self.end_date,
+                        "End date is required unless "
+                        "'I currently work here' is checked.",
+                    )
+            else:
+                if end > today:
+                    add_error(
+                        self.end_date,
+                        "End date cannot be later than today.",
+                    )
+                if start is not None and end < start:
+                    add_error(
+                        self.end_date,
+                        "End date cannot be before start date.",
+                    )
+
+        return valid and not self.errors

@@ -1,0 +1,16 @@
+<div data-phone-field>
+    {{ form.phone.label(class_="form-label") }}
+    <div class="input-group">
+        {{ form.phone_country(class_="form-select flex-grow-0 w-auto", data_phone_country="true", aria_label="Country code") }}
+        {{ form.phone(class_="form-control", type="tel", inputmode="numeric", autocomplete="tel-national", maxlength="30", data_phone_number="true", aria_describedby="phone-hint phone-error") }}
+    </div>
+    <div class="form-text" id="phone-hint" data-phone-hint>For +91, enter 10 digits starting with 6, 7, 8 or 9. For other country codes, enter 6 to 14 digits.</div>
+    {% if form.phone_country.errors %}
+        <div class="text-danger small" data-phone-country-error>
+            {% for error in form.phone_country.errors %}{{ error }}{% endfor %}
+        </div>
+    {% endif %}
+    <div class="text-danger small" id="phone-error" data-phone-error{% if not form.phone.errors %} hidden{% endif %}>
+        {% for error in form.phone.errors %}{{ error }}{% endfor %}
+    </div>
+</div>

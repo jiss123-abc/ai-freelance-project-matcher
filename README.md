@@ -82,3 +82,36 @@ the selected listed degree, with an "Other (type it)" option for missing
 specialisations; an unlisted degree allows free typing. Users can still type
 any free-form value where allowed. Custom values typed by one user are saved
 only to that user's profile and are never added to shared suggestion lists.
+
+## Matching engine
+
+`app/matching/` is a pure-Python matching package with no Flask or route
+imports. It uses `spacy.blank("en")` with a case-insensitive `PhraseMatcher`
+for skill extraction, so no model download is needed, and preserves distinct
+names such as `C`, `C++`, `C#`, and `Node.js`.
+
+The score is calculated from plain Python data:
+
+```text
+score = 70% skill coverage + 30% TF-IDF cosine similarity
+skill coverage = matched project skills / all project skills
+```
+
+Project text is `title + description`. Freelancer text is `bio + interests +
+experience`. If a project has no listed skills, only text similarity is used:
+`score = 100 * text similarity`. Empty text has similarity `0` and never
+raises an error. Recommending projects considers only projects with status
+`open`, and missing skills are the project skills the freelancer does not have.
+
+Worked example: a project lists `Python` and `SQL`; the freelancer has
+`Python`; their text is identical (`cosine similarity = 1.0`).
+
+```text
+skill coverage = 1 / 2 = 0.5
+score = 70 * 0.5 + 30 * 1.0 = 65.0
+missing skills = ["SQL"]
+```
+
+`data/sample_matching_data.json` contains clearly labelled sample data across
+software/IT, commerce, healthcare, civil engineering, education, and
+hospitality for tests and examples.

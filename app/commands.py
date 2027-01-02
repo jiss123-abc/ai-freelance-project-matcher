@@ -82,3 +82,80 @@ def register_commands(app):
         click.echo(
             f"Seeded skills: {added} added, {skipped} already existed."
         )
+
+    @app.cli.command("load-sample-data")
+    def load_sample_data_command():
+        """Load clearly labelled fictional demo data."""
+        from .sample_data import (
+            SampleDataError,
+            load_sample_data,
+            sample_data_state,
+            sample_login_examples,
+        )
+
+        try:
+            state = sample_data_state()
+        except SampleDataError as error:
+            raise click.ClickException(str(error))
+
+        if state == "loaded":
+            click.echo(
+                "Sample data is already loaded. Nothing was changed."
+            )
+            return
+        if state == "conflict":
+            raise click.ClickException(
+                "Sample accounts conflict with existing users or sample "
+                "data is partially present. No changes were made."
+            )
+
+        password = click.prompt(
+            "Demo account password",
+            hide_input=True,
+            confirmation_prompt=True,
+        )
+        errors = password_policy_errors(password)
+        if errors:
+            raise click.ClickException(" ".join(errors))
+
+        try:
+            summary = load_sample_data(password)
+        except SampleDataError as error:
+            raise click.ClickException(str(error))
+
+        click.echo(
+            "Sample data loaded: "
+            f"{summary['freelancers']} freelancers, "
+            f"{summary['clients']} clients, "
+            f"{summary['projects']} projects, "
+            f"{summary['applications']} applications "
+            f"({summary['skills_created']} new sample skills)."
+        )
+        examples = ", ".join(sample_login_examples())
+        click.echo(
+            "All sample freelancer and client accounts use the password "
+            f"you entered. Example logins: {examples}"
+        )
+
+    @app.cli.command("remove-sample-data")
+    def remove_sample_data_command():
+        """Remove only the fictional sample data records."""
+        from .sample_data import SampleDataError, remove_sample_data
+
+        try:
+            summary = remove_sample_data()
+        except SampleDataError as error:
+            raise click.ClickException(str(error))
+
+        if not summary["found"]:
+            click.echo("No sample data found. Nothing was removed.")
+            return
+
+        click.echo(
+            "Sample data removed: "
+            f"{summary['freelancers']} freelancers, "
+            f"{summary['clients']} clients, "
+            f"{summary['projects']} projects, "
+            f"{summary['applications']} applications, "
+            f"{summary['skills']} sample skills."
+        )

@@ -1,3 +1,4 @@
+from .admin import SkillForm, UserForm
 from .auth import LoginForm, RegistrationForm
 from .common import ActionForm
 from .profile import (
@@ -17,4 +18,6 @@ __all__ = [
     "LoginForm",
     "ProjectForm",
     "RegistrationForm",
+    "SkillForm",
+    "UserForm",
 ]

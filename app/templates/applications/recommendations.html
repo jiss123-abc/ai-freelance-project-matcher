@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+{% block title %}Recommendations - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Recommended Projects</h1>
+        <p class="text-muted mb-0">Open projects ranked by your match score.</p>
+    </div>
+    <a class="btn btn-outline-secondary" href="{{ url_for('applications.my_applications') }}">My Applications</a>
+</div>
+
+<form method="get" action="{{ url_for('applications.recommendations') }}" class="card shadow-sm mb-4">
+    <div class="card-body">
+        <div class="row g-3 align-items-end">
+            <div class="col-md-5">
+                <label for="recommendation-search" class="form-label">Search</label>
+                <input type="search" class="form-control" id="recommendation-search" name="q" value="{{ query }}" placeholder="Title or description">
+            </div>
+            <div class="col-md-3">
+                <label for="recommendation-skill" class="form-label">Required skill</label>
+                <select class="form-select" id="recommendation-skill" name="skill">
+                    <option value="">Any skill</option>
+                    {% for skill in skills %}
+                        <option value="{{ skill.skill_id }}"{% if selected_skill_id == skill.skill_id %} selected{% endif %}>{{ skill.skill_name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label for="recommendation-min-score" class="form-label">Minimum score</label>
+                <input type="number" class="form-control" id="recommendation-min-score" name="min_score" min="0" max="100" step="0.01" value="{{ min_score_value }}">
+            </div>
+            <div class="col-md-2 d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Filter</button>
+                <a class="btn btn-outline-secondary" href="{{ url_for('applications.recommendations') }}">Reset</a>
+            </div>
+        </div>
+    </div>
+</form>
+
+<p class="text-muted">
+    Showing {{ recommendations|length }} of {{ total_open }} open project{{ "" if total_open == 1 else "s" }}.
+</p>
+
+{% if recommendations %}
+    <div class="row g-3">
+        {% for item in recommendations %}
+            {% set project = item.project %}
+            <div class="col-12">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start gap-3">
+                            <div>
+                                <h2 class="h5 mb-1">{{ project.title }}</h2>
+                                {% if project.client and project.client.company_name %}
+                                    <div class="small text-muted">{{ project.client.company_name }}</div>
+                                {% endif %}
+                            </div>
+                            <span class="badge text-bg-primary fs-6">{{ "%.2f"|format(item.score) }} / 100</span>
+                        </div>
+
+                        {% if project.description %}
+                            <p class="mt-3 mb-2">{{ project.description }}</p>
+                        {% endif %}
+
+                        <div class="small mb-1">
+                            <strong>Match score:</strong> {{ "%.2f"|format(item.score) }} / 100
+                        </div>
+                        <div class="small mb-1">
+                            <strong>Required skills:</strong>
+                            {% if project.skills %}
+                                {{ project.skills | map(attribute='skill_name') | join(', ') }}
+                            {% else %}
+                                None listed
+                            {% endif %}
+                        </div>
+                        <div class="small mb-3">
+                            <strong>Missing skills:</strong>
+                            {% if item.missing_skills %}
+                                {% for skill_name in item.missing_skills %}
+                                    <span class="badge text-bg-warning">{{ skill_name }}</span>
+                                {% endfor %}
+                            {% else %}
+                                <span class="text-success">None</span>
+                            {% endif %}
+                        </div>
+
+                        <div class="d-flex flex-wrap align-items-center gap-2">
+                            {% if project.project_id in applied_project_ids %}
+                                <span class="badge text-bg-secondary">Applied</span>
+                                <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('applications.my_applications') }}">View application status</a>
+                            {% else %}
+                                <form method="post" action="{{ url_for('applications.apply_to_project', project_id=project.project_id) }}" class="d-inline">
+                                    {{ action_form.hidden_tag() }}
+                                    <button type="submit" class="btn btn-sm btn-primary">Apply</button>
+                                </form>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+{% elif total_open == 0 %}
+    <div class="alert alert-info">There are no open projects right now.</div>
+{% else %}
+    <div class="alert alert-info">No open projects match your search and filters.</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}Skills - Admin - Freelance Project Matcher{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="h3 mb-1">Skills</h1>
+        <p class="text-muted mb-0">Maintain the skill list used for projects and freelancer profiles.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-outline-secondary" href="{{ url_for('admin.dashboard') }}">Back to dashboard</a>
+        <a class="btn btn-primary" href="{{ url_for('admin.new_skill') }}">Add skill</a>
+    </div>
+</div>
+
+{% if skills %}
+    <div class="table-responsive">
+        <table class="table table-hover align-middle bg-white shadow-sm rounded">
+            <thead>
+                <tr>
+                    <th scope="col">Skill</th>
+                    <th scope="col">Type</th>
+                    <th scope="col">Projects</th>
+                    <th scope="col">Freelancers</th>
+                    <th scope="col" class="text-end">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for skill in skills %}
+                    <tr>
+                        <td>{{ skill.skill_name }}</td>
+                        <td>{{ skill.skill_type or "—" }}</td>
+                        <td>{{ skill.projects|length }}</td>
+                        <td>{{ skill.freelancer_profiles|length }}</td>
+                        <td class="text-end">
+                            <div class="d-inline-flex flex-wrap justify-content-end gap-2">
+                                <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('admin.edit_skill', skill_id=skill.skill_id) }}">Edit</a>
+                                <button type="button" class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#confirmActionModal" data-confirm-action="{{ url_for('admin.delete_skill', skill_id=skill.skill_id) }}" data-confirm-message="Delete skill {{ skill.skill_name }}? It will be removed from projects and freelancer profiles." data-confirm-variant="danger">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% else %}
+    <div class="alert alert-info">
+        No skills have been added yet.
+        <a href="{{ url_for('admin.new_skill') }}">Add the first skill</a>.
+    </div>
+{% endif %}
+
+{% include "_confirm_modal.html" %}
+{% endblock %}

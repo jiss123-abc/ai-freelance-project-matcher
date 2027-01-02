@@ -10,26 +10,70 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
             <a class="navbar-brand" href="{{ url_for('main.home') }}">Freelance Project Matcher</a>
-            <div class="d-flex align-items-center gap-2">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
                 {% if current_user.is_authenticated %}
-                    {% if current_user.role == "freelancer" %}
-                        <a class="btn btn-outline-light btn-sm" href="{{ url_for('profile.freelancer_profile') }}">My Profile</a>
-                    {% elif current_user.role == "client" %}
-                        <a class="btn btn-outline-light btn-sm" href="{{ url_for('profile.client_profile') }}">Company Profile</a>
-                        <a class="btn btn-outline-light btn-sm" href="{{ url_for('projects.list_projects') }}">My Projects</a>
-                    {% endif %}
-                    <span class="navbar-text text-light">{{ current_user.full_name }} ({{ current_user.role }})</span>
-                    <form method="post" action="{{ url_for('auth.logout') }}" class="d-inline">
-                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-                        <button type="submit" class="btn btn-outline-light btn-sm">Log out</button>
-                    </form>
+                    <ul class="navbar-nav me-auto my-2 my-lg-0">
+                        {% if current_user.role == "freelancer" %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('applications.recommendations') }}">Recommendations</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('applications.my_applications') }}">My Applications</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('profile.freelancer_profile') }}">My Profile</a>
+                            </li>
+                        {% elif current_user.role == "client" %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('projects.list_projects') }}">My Projects</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('profile.client_profile') }}">Company Profile</a>
+                            </li>
+                        {% elif current_user.role == "admin" %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('main.home') }}">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('admin.users') }}">Users</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('admin.projects') }}">Projects</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('admin.skills') }}">Skills</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('admin.analytics') }}">Analytics</a>
+                            </li>
+                        {% endif %}
+                    </ul>
+                    <div class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-2">
+                        <span class="navbar-text text-light">{{ current_user.full_name }} ({{ current_user.role }})</span>
+                        <form method="post" action="{{ url_for('auth.logout') }}" class="d-inline">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            <button type="submit" class="btn btn-outline-light btn-sm">Log out</button>
+                        </form>
+                    </div>
                 {% else %}
-                    <a class="btn btn-outline-light btn-sm" href="{{ url_for('auth.login') }}">Log in</a>
-                    <a class="btn btn-primary btn-sm" href="{{ url_for('auth.register') }}">Register</a>
+                    <div class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-2 ms-lg-auto">
+                        <a class="btn btn-outline-light btn-sm" href="{{ url_for('auth.login') }}">Log in</a>
+                        <a class="btn btn-primary btn-sm" href="{{ url_for('auth.register') }}">Register</a>
+                    </div>
                 {% endif %}
             </div>
         </div>
     </nav>
+    {% if sample_data_loaded %}
+        <div id="demo-data-note" class="border-bottom bg-info-subtle py-1 small text-info-emphasis" role="note">
+            <div class="container">
+                <strong>Demo data</strong> is loaded. Names, companies, projects and applications are fictional sample records.
+            </div>
+        </div>
+    {% endif %}
 
     <main class="container py-4">
         {% with messages = get_flashed_messages(with_categories=true) %}
@@ -47,6 +91,8 @@
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/unsaved.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/confirmations.js') }}"></script>
     {% block scripts %}{% endblock %}
 </body>
 </html>

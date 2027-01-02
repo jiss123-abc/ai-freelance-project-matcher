@@ -208,6 +208,12 @@ def _prefix_match(value, terms):
     )
 
 
+def _starts_with_query(value, raw_query):
+    query_key = normalize_search(" ".join(raw_query.split()))
+    value_key = normalize_search(" ".join(str(value).split()))
+    return bool(query_key) and value_key.startswith(query_key)
+
+
 def search_starter(
     category,
     query,
@@ -217,12 +223,15 @@ def search_starter(
     allow_empty=False,
 ):
     raw_query = (query or "").strip()
+    min_query_length = (
+        1 if category in {"job_title", "company"} else 2
+    )
     if not raw_query:
         if not allow_empty:
             return []
         terms = ()
     else:
-        if len(raw_query) < 2 and not allow_empty:
+        if len(raw_query) < min_query_length and not allow_empty:
             return []
         terms = tokenize_search(raw_query)
         if not terms and not allow_empty:
@@ -243,10 +252,13 @@ def search_starter(
     if not terms:
         return list(values[:limit])
 
-    results = []
+    prefix_results = []
+    other_results = []
     for value in values:
-        if _prefix_match(value, terms):
-            results.append(value)
-            if len(results) >= limit:
-                break
-    return results
+        if not _prefix_match(value, terms):
+            continue
+        if _starts_with_query(value, raw_query):
+            prefix_results.append(value)
+        else:
+            other_results.append(value)
+    return (prefix_results + other_results)[:limit]

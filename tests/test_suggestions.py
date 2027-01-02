@@ -595,6 +595,8 @@ def test_free_typed_values_still_save_on_profile_and_history(
             "csrf_token": token,
             "job_title": "Custom Job",
             "company_name": "Custom Co",
+            "start_date": "2022-01-01",
+            "currently_working": "y",
         },
     )
     assert response.status_code == 302

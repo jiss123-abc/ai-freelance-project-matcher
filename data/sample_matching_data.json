@@ -1,0 +1,155 @@
+{
+  "description": "Sample data only for the Step 5 matching engine tests and worked examples. None of these projects, freelancers, or skills are real records.",
+  "skills": [
+    {"skill_name": "Python", "skill_type": "technical"},
+    {"skill_name": "SQL", "skill_type": "technical"},
+    {"skill_name": "C", "skill_type": "technical"},
+    {"skill_name": "C++", "skill_type": "technical"},
+    {"skill_name": "C#", "skill_type": "technical"},
+    {"skill_name": "Node.js", "skill_type": "technical"},
+    {"skill_name": "Accounting", "skill_type": "commerce"},
+    {"skill_name": "Taxation", "skill_type": "commerce"},
+    {"skill_name": "Financial Reporting", "skill_type": "commerce"},
+    {"skill_name": "Patient Care", "skill_type": "healthcare"},
+    {"skill_name": "Medical Records", "skill_type": "healthcare"},
+    {"skill_name": "Health Education", "skill_type": "healthcare"},
+    {"skill_name": "AutoCAD", "skill_type": "engineering"},
+    {"skill_name": "Structural Engineering", "skill_type": "engineering"},
+    {"skill_name": "Quantity Surveying", "skill_type": "engineering"},
+    {"skill_name": "Teaching", "skill_type": "education"},
+    {"skill_name": "Curriculum Development", "skill_type": "education"},
+    {"skill_name": "Science", "skill_type": "education"},
+    {"skill_name": "Hospitality Management", "skill_type": "hospitality"},
+    {"skill_name": "Customer Service", "skill_type": "hospitality"}
+  ],
+  "projects": [
+    {
+      "project_id": 1,
+      "title": "Legacy C and C++ Tooling Refresh",
+      "description": "Update C and C++ command-line tools and build a C# desktop dashboard backed by Node.js services. Work with SQL data.",
+      "status": "open",
+      "skills": ["C", "C++", "C#", "Node.js", "SQL"]
+    },
+    {
+      "project_id": 2,
+      "title": "Accounting and GST Reconciliation",
+      "description": "Reconcile accounts, prepare GST returns, and create monthly finance reports for a small trading company.",
+      "status": "open",
+      "skills": ["Accounting", "Taxation", "Financial Reporting"]
+    },
+    {
+      "project_id": 3,
+      "title": "Community Health Clinic Support",
+      "description": "Provide patient care, maintain medical records, and support community health education activities.",
+      "status": "open",
+      "skills": ["Patient Care", "Medical Records", "Health Education"]
+    },
+    {
+      "project_id": 4,
+      "title": "Structural Design for a Low-Rise Building",
+      "description": "Prepare structural drawings, quantity estimates, and site inspection notes for a reinforced concrete building using AutoCAD.",
+      "status": "closed",
+      "skills": ["AutoCAD", "Structural Engineering", "Quantity Surveying"]
+    },
+    {
+      "project_id": 5,
+      "title": "School Science Curriculum Content",
+      "description": "Write lesson plans, science worksheets, and classroom activities for middle school students.",
+      "status": "open",
+      "skills": ["Teaching", "Curriculum Development", "Science"]
+    },
+    {
+      "project_id": 6,
+      "title": "Hotel Guest Experience Audit",
+      "description": "Review front desk service, housekeeping checklists, and guest feedback to improve hospitality quality.",
+      "status": "open",
+      "skills": ["Hospitality Management", "Customer Service"]
+    }
+  ],
+  "freelancers": [
+    {
+      "freelancer_id": 1,
+      "name": "Sample Software Freelancer",
+      "skills": ["Python", "C", "C++", "C#", "Node.js", "SQL"],
+      "bio": "Software developer building command-line tools, desktop dashboards, and Node.js services.",
+      "interests": "Legacy systems, automation, and SQL data reporting.",
+      "experience": [
+        {
+          "job_title": "Software Developer",
+          "company_name": "Sample Tech Studio",
+          "description": "Maintained C and C++ tools and built C# desktop applications."
+        }
+      ]
+    },
+    {
+      "freelancer_id": 2,
+      "name": "Sample Commerce Freelancer",
+      "skills": ["Accounting", "Taxation", "Financial Reporting"],
+      "bio": "Commerce graduate handling accounting, taxation, and financial reporting.",
+      "interests": "GST compliance and small business finance.",
+      "experience": [
+        {
+          "job_title": "Accounts Executive",
+          "company_name": "Sample Trading Company",
+          "description": "Prepared monthly accounts and GST returns for trading companies."
+        }
+      ]
+    },
+    {
+      "freelancer_id": 3,
+      "name": "Sample Healthcare Freelancer",
+      "skills": ["Patient Care", "Health Education"],
+      "bio": "Nurse providing patient care and community health education.",
+      "interests": "Preventive healthcare and clinic operations.",
+      "experience": [
+        {
+          "job_title": "Staff Nurse",
+          "company_name": "Sample Community Clinic",
+          "description": "Supported patient care and health education programmes."
+        }
+      ]
+    },
+    {
+      "freelancer_id": 4,
+      "name": "Sample Civil Engineering Freelancer",
+      "skills": ["AutoCAD", "Structural Engineering", "Quantity Surveying"],
+      "bio": "Civil engineer preparing structural drawings and quantity estimates with AutoCAD.",
+      "interests": "Reinforced concrete design and site inspection.",
+      "experience": [
+        {
+          "job_title": "Civil Engineer",
+          "company_name": "Sample Design Consultancy",
+          "description": "Designed low-rise reinforced concrete buildings and checked site work."
+        }
+      ]
+    },
+    {
+      "freelancer_id": 5,
+      "name": "Sample Education Freelancer",
+      "skills": ["Teaching", "Curriculum Development", "Science"],
+      "bio": "Middle school science teacher writing lesson plans and classroom activities.",
+      "interests": "Science worksheets and practical classroom activities.",
+      "experience": [
+        {
+          "job_title": "Science Teacher",
+          "company_name": "Sample Public School",
+          "description": "Developed middle school science curriculum and worksheets."
+        }
+      ]
+    },
+    {
+      "freelancer_id": 6,
+      "name": "Sample Hospitality Freelancer",
+      "skills": ["Hospitality Management", "Customer Service"],
+      "bio": "Hospitality professional reviewing front desk service, housekeeping, and guest feedback.",
+      "interests": "Guest experience audits and service quality.",
+      "experience": [
+        {
+          "job_title": "Front Office Supervisor",
+          "company_name": "Sample Hotel",
+          "description": "Managed front desk operations and housekeeping checklists."
+        }
+      ]
+    }
+  ]
+}

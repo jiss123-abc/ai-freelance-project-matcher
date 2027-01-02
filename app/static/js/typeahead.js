@@ -65,6 +65,17 @@
         var multi = input.dataset.multi === "true";
         var showOnFocus = input.dataset.showOnFocus === "true";
         var degreeSource = input.dataset.degreeSource || "";
+        var minQueryLength = MIN_QUERY_LENGTH;
+        var datasetMinQueryLength = parseInt(
+            input.dataset.minQueryLength || "",
+            10
+        );
+        if (
+            !isNaN(datasetMinQueryLength) &&
+            datasetMinQueryLength >= 0
+        ) {
+            minQueryLength = datasetMinQueryLength;
+        }
 
         var wrapper = document.createElement("div");
         wrapper.className = "position-relative";
@@ -325,7 +336,7 @@
 
         function fetchSuggestions(query, options) {
             options = options || {};
-            if (!options.showAll && query.length < MIN_QUERY_LENGTH) {
+            if (!options.showAll && query.length < minQueryLength) {
                 closeMenu();
                 return;
             }
@@ -391,7 +402,7 @@
         input.addEventListener("input", function () {
             cancelPending();
             var query = queryText(input, multi);
-            if (query.length < MIN_QUERY_LENGTH) {
+            if (query.length < minQueryLength) {
                 if (category === "institution" && query.length > 0) {
                     render([customInstitutionItem(query, [])]);
                 } else {

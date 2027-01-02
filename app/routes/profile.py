@@ -1,4 +1,5 @@
-from datetime import date
+import calendar
+from datetime import date, datetime
 
 from flask import (
     Blueprint,
@@ -28,9 +29,33 @@ from ..models import (
     FreelancerProfile,
     Skill,
 )
+from ..models.base import utcnow
+from ..phone import populate_form_phone_from_stored
 from ..suggestions import degree_fields_payload
 
 profile_bp = Blueprint("profile", __name__)
+
+
+def six_months_before(day):
+    month = day.month - 6
+    year = day.year
+    if month <= 0:
+        month += 12
+        year -= 1
+    last_day = calendar.monthrange(year, month)[1]
+    return date(year, month, min(day.day, last_day))
+
+
+def is_profile_outdated(updated_at, today=None):
+    if updated_at is None:
+        return False
+    today = today or date.today()
+    updated_date = (
+        updated_at.date()
+        if isinstance(updated_at, datetime)
+        else updated_at
+    )
+    return updated_date < six_months_before(today)
 
 
 def clean_text(value):
@@ -107,6 +132,15 @@ def render_education_form(form, heading):
     )
 
 
+def render_experience_form(form, heading):
+    return render_template(
+        "profile/experience_form.html",
+        form=form,
+        heading=heading,
+        today=date.today().isoformat(),
+    )
+
+
 def get_owned_experience(experience_id, profile):
     experience = db.session.get(Experience, experience_id)
     if experience is None:
@@ -126,9 +160,10 @@ def freelancer_profile():
 
     if request.method == "GET":
         form.skills.data = [skill.skill_id for skill in profile.skills]
+        populate_form_phone_from_stored(form, profile.phone)
 
     if form.validate_on_submit():
-        profile.phone = clean_text(form.phone.data)
+        profile.phone = form.formatted_phone
         profile.location = clean_text(form.location.data)
         profile.bio = clean_text(form.bio.data)
         profile.interests = clean_text(form.interests.data)
@@ -136,9 +171,10 @@ def freelancer_profile():
             form.preferred_work_areas.data
         )
         profile.skills = selected_skills(form.skills.data)
+        profile.updated_at = utcnow()
         db.session.commit()
-        flash("Freelancer profile updated.", "success")
-        return redirect(url_for("profile.freelancer_profile"))
+        flash("Profile saved", "success")
+        return redirect(url_for("main.home"))
 
     action_form = ActionForm()
     return render_template(
@@ -148,6 +184,8 @@ def freelancer_profile():
         education_entries=list(profile.education),
         experience_entries=list(profile.experience),
         action_form=action_form,
+        profile_last_updated=profile.updated_at.strftime("%Y-%m-%d"),
+        profile_needs_review=is_profile_outdated(profile.updated_at),
     )
 
 
@@ -168,6 +206,7 @@ def add_education():
             end_year=optional_year(form.end_year.data),
         )
         db.session.add(education)
+        profile.updated_at = utcnow()
         db.session.commit()
         flash("Education entry added.", "success")
         return redirect(url_for("profile.freelancer_profile"))
@@ -195,6 +234,7 @@ def edit_education(education_id):
         education.field_of_study = clean_text(form.field_of_study.data)
         education.start_year = optional_year(form.start_year.data)
         education.end_year = optional_year(form.end_year.data)
+        profile.updated_at = utcnow()
         db.session.commit()
         flash("Education entry updated.", "success")
         return redirect(url_for("profile.freelancer_profile"))
@@ -214,8 +254,9 @@ def delete_education(education_id):
         abort(400)
     education = get_owned_education(education_id, profile)
     db.session.delete(education)
+    profile.updated_at = utcnow()
     db.session.commit()
-    flash("Education entry deleted.", "info")
+    flash("Education entry deleted.", "success")
     return redirect(url_for("profile.freelancer_profile"))
 
 
@@ -233,18 +274,19 @@ def add_experience():
             company_name=clean_text(form.company_name.data),
             description=clean_text(form.description.data),
             start_date=form.start_date.data,
-            end_date=form.end_date.data,
+            end_date=(
+                None
+                if form.currently_working.data
+                else form.end_date.data
+            ),
         )
         db.session.add(experience)
+        profile.updated_at = utcnow()
         db.session.commit()
         flash("Experience entry added.", "success")
         return redirect(url_for("profile.freelancer_profile"))
 
-    return render_template(
-        "profile/experience_form.html",
-        form=form,
-        heading="Add experience",
-    )
+    return render_experience_form(form, "Add experience")
 
 
 @profile_bp.route(
@@ -256,22 +298,23 @@ def edit_experience(experience_id):
     profile = get_or_create_freelancer_profile()
     experience = get_owned_experience(experience_id, profile)
     form = ExperienceForm(obj=experience)
+    if request.method == "GET" and experience.end_date is None:
+        form.currently_working.data = True
 
     if form.validate_on_submit():
         experience.job_title = form.job_title.data.strip()
         experience.company_name = clean_text(form.company_name.data)
         experience.description = clean_text(form.description.data)
         experience.start_date = form.start_date.data
-        experience.end_date = form.end_date.data
+        experience.end_date = (
+            None if form.currently_working.data else form.end_date.data
+        )
+        profile.updated_at = utcnow()
         db.session.commit()
         flash("Experience entry updated.", "success")
         return redirect(url_for("profile.freelancer_profile"))
 
-    return render_template(
-        "profile/experience_form.html",
-        form=form,
-        heading="Edit experience",
-    )
+    return render_experience_form(form, "Edit experience")
 
 
 @profile_bp.route(
@@ -286,8 +329,9 @@ def delete_experience(experience_id):
         abort(400)
     experience = get_owned_experience(experience_id, profile)
     db.session.delete(experience)
+    profile.updated_at = utcnow()
     db.session.commit()
-    flash("Experience entry deleted.", "info")
+    flash("Experience entry deleted.", "success")
     return redirect(url_for("profile.freelancer_profile"))
 
 
@@ -297,17 +341,19 @@ def delete_experience(experience_id):
 def client_profile():
     profile = get_or_create_client_profile()
     form = ClientProfileForm(obj=profile)
+    if request.method == "GET":
+        populate_form_phone_from_stored(form, profile.phone)
 
     if form.validate_on_submit():
         profile.company_name = form.company_name.data.strip()
         profile.company_description = clean_text(
             form.company_description.data
         )
-        profile.phone = clean_text(form.phone.data)
+        profile.phone = form.formatted_phone
         profile.location = clean_text(form.location.data)
         db.session.commit()
-        flash("Company profile updated.", "success")
-        return redirect(url_for("profile.client_profile"))
+        flash("Profile saved", "success")
+        return redirect(url_for("main.home"))
 
     return render_template(
         "profile/client.html", form=form, profile=profile

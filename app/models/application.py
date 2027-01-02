@@ -3,6 +3,15 @@ from .base import utcnow
 
 
 class Application(db.Model):
+    STATUS_PENDING = "pending"
+    STATUS_ACCEPTED = "accepted"
+    STATUS_REJECTED = "rejected"
+    STATUS_LABELS = {
+        STATUS_PENDING: "Pending",
+        STATUS_ACCEPTED: "Accepted",
+        STATUS_REJECTED: "Rejected",
+    }
+
     __tablename__ = "applications"
     __table_args__ = (
         db.UniqueConstraint(
@@ -32,3 +41,15 @@ class Application(db.Model):
 
     project = db.relationship("Project", back_populates="applications")
     profile = db.relationship("FreelancerProfile", back_populates="applications")
+
+    @property
+    def is_pending(self):
+        return (
+            str(self.status or "").strip().casefold()
+            == self.STATUS_PENDING
+        )
+
+    @property
+    def status_label(self):
+        key = str(self.status or "").strip().casefold()
+        return self.STATUS_LABELS.get(key, str(self.status or "").title())

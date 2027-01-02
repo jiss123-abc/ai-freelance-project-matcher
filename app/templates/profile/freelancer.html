@@ -5,6 +5,17 @@
 {% block content %}
 <h1 class="h3 mb-4">My Profile</h1>
 
+<p class="text-muted mb-2" data-profile-updated>Last updated: {{ profile_last_updated }}</p>
+
+{% if profile_needs_review %}
+    <div class="alert alert-warning alert-dismissible fade show" role="alert" data-profile-reminder>
+        <strong>Please review your profile.</strong>
+        This profile was last updated more than 6 months ago. Check that your details,
+        skills, education, and experience are still current.
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Dismiss"></button>
+    </div>
+{% endif %}
+
 <div class="card shadow-sm mb-4">
     <div class="card-body">
         <h2 class="h5 mb-3">Profile details</h2>
@@ -13,11 +24,7 @@
 
             <div class="row g-3">
                 <div class="col-md-6">
-                    {{ form.phone.label(class_="form-label") }}
-                    {{ form.phone(class_="form-control") }}
-                    {% for error in form.phone.errors %}
-                        <div class="text-danger small">{{ error }}</div>
-                    {% endfor %}
+                    {% include "profile/_phone_field.html" %}
                 </div>
                 <div class="col-md-6">
                     {{ form.location.label(class_="form-label") }}
@@ -105,10 +112,7 @@
                                     </div>
                                     <div class="d-flex gap-2">
                                         <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('profile.edit_education', education_id=entry.education_id) }}">Edit</a>
-                                        <form method="post" action="{{ url_for('profile.delete_education', education_id=entry.education_id) }}">
-                                            {{ action_form.hidden_tag() }}
-                                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
-                                        </form>
+                                        <button type="button" class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#confirmActionModal" data-confirm-action="{{ url_for('profile.delete_education', education_id=entry.education_id) }}" data-confirm-message="Delete education entry &quot;{{ entry.institution }}&quot;?" data-confirm-variant="danger">Delete</button>
                                     </div>
                                 </div>
                             </li>
@@ -137,15 +141,12 @@
                                         <strong>{{ entry.job_title }}</strong>
                                         {% if entry.company_name %}<div>{{ entry.company_name }}</div>{% endif %}
                                         {% if entry.start_date or entry.end_date %}
-                                            <div class="small text-muted">{{ entry.start_date or "" }} - {{ entry.end_date or "" }}</div>
+                                            <div class="small text-muted">{{ entry.start_date or "" }} - {{ entry.end_date or "Present" }}</div>
                                         {% endif %}
                                     </div>
                                     <div class="d-flex gap-2">
                                         <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('profile.edit_experience', experience_id=entry.experience_id) }}">Edit</a>
-                                        <form method="post" action="{{ url_for('profile.delete_experience', experience_id=entry.experience_id) }}">
-                                            {{ action_form.hidden_tag() }}
-                                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
-                                        </form>
+                                        <button type="button" class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#confirmActionModal" data-confirm-action="{{ url_for('profile.delete_experience', experience_id=entry.experience_id) }}" data-confirm-message="Delete experience entry &quot;{{ entry.job_title }}&quot;{% if entry.company_name %} at {{ entry.company_name }}{% endif %}?" data-confirm-variant="danger">Delete</button>
                                     </div>
                                 </div>
                             </li>
@@ -158,8 +159,11 @@
         </div>
     </div>
 </div>
+
+{% include "_confirm_modal.html" %}
 {% endblock %}
 
 {% block scripts %}
+<script src="{{ url_for('static', filename='js/phone.js') }}"></script>
 <script src="{{ url_for('static', filename='js/typeahead.js') }}"></script>
 {% endblock %}

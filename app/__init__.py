@@ -38,6 +38,8 @@ def create_app(config_object=None):
     from . import models  # noqa: F401
     from .commands import register_commands
     from .models import User
+    from .routes.admin import admin_bp
+    from .routes.applications import applications_bp
     from .routes.auth import auth_bp
     from .routes.main import main_bp
     from .routes.profile import profile_bp
@@ -53,9 +55,17 @@ def create_app(config_object=None):
 
     register_commands(app)
     app.register_blueprint(main_bp)
+    app.register_blueprint(admin_bp)
     app.register_blueprint(auth_bp)
+    app.register_blueprint(applications_bp)
     app.register_blueprint(profile_bp)
     app.register_blueprint(projects_bp)
     app.register_blueprint(suggestions_bp)
+
+    from .sample_data import sample_data_is_loaded
+
+    @app.context_processor
+    def inject_sample_data_notice():
+        return {"sample_data_loaded": sample_data_is_loaded()}
 
     return app
